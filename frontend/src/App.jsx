@@ -180,7 +180,7 @@ export default function App() {
           setActiveProjectId(updatedProject.projectId || updatedProject._id);
           setHandoverJustExecuted(true);
           navigateTo('workspace');
-          return;
+          return { success: true, project: updatedProject, handoverRecord: backendHandoverRecord };
         }
       }
     } catch (err) {
@@ -298,7 +298,12 @@ export default function App() {
           currentProgress: project.progress !== undefined ? project.progress : 0,
           health: project.health || 'Not Tracked',
           healthScore: project.healthScore !== undefined ? project.healthScore : 0,
-          currentVersionNumber: 1,
+          currentVersionNumber: project.currentVersionNumber || 1,
+          isContinuation: Boolean(project.isContinuation),
+          isOpenToHandover: Boolean(project.isOpenToHandover),
+          previousTeam: project.previousTeam || null,
+          handoverHistory: project.handoverHistory || [],
+          automatedHandoverReport: project.automatedHandoverReport || null,
           lastUpdateDaysAgo: 0,
           team: project.team || {
             name: '',
@@ -307,6 +312,9 @@ export default function App() {
           }
         }, ...prev];
       });
+      if (Array.isArray(project.handoverHistory) && project.handoverHistory.length > 0) {
+        setHandoverRecord(project.handoverHistory[0]);
+      }
       setActiveProjectId(projId);
     }
     navigateTo('workspace');

@@ -165,7 +165,20 @@ const redeemInvite = async (req, res, next) => {
         progress: project.progress,
         currentMilestone: project.currentMilestone,
         team: project.team,
-        timeline: project.timeline
+        timeline: project.timeline,
+        currentVersionNumber: project.currentVersionNumber || 1,
+        isContinuation: Boolean(project.isContinuation),
+        isOpenToHandover: Boolean(project.isOpenToHandover),
+        handoverOpenedAt: project.handoverOpenedAt || null,
+        handoverReason: project.handoverReason || '',
+        previousTeam: project.previousTeam || null,
+        handoverHistory: project.handoverHistory || [],
+        automatedHandoverReport: project.automatedHandoverReport || null,
+        studentSummary: project.studentSummary || '',
+        projectStory: project.projectStory || '',
+        problemStatement: project.problemStatement || '',
+        githubUrl: project.githubUrl || '',
+        githubIntegration: project.githubIntegration || { isConnected: false }
       }
     });
   } catch (error) {

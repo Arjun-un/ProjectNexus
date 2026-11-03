@@ -1647,19 +1647,30 @@ exports.executeProjectHandover = async (req, res) => {
       members: []
     };
 
-    const finalCompletedModules = Array.isArray(completedModules) && completedModules.length > 0 ? completedModules : [
+    const extractArray = (val, altVal) => {
+      const target = val !== undefined ? val : altVal;
+      if (Array.isArray(target)) return target.map(s => String(s).trim()).filter(Boolean);
+      if (typeof target === 'string') return target.split('\n').map(s => s.trim()).filter(Boolean);
+      return [];
+    };
+
+    const parsedCompleted = extractArray(completedModules, req.body.completed);
+    const parsedPending = extractArray(pendingModules, req.body.pending);
+    const parsedIssues = extractArray(knownIssues, req.body.issues);
+
+    const finalCompletedModules = parsedCompleted.length > 0 ? parsedCompleted : [
       'Sprint 1 & 2 baseline specifications and architecture verified',
       'User authentication, database schema, and REST API foundation',
       `Milestone deliverables passed faculty review at ${progressAtHandover}% progress`
     ];
 
-    const finalPendingModules = Array.isArray(pendingModules) && pendingModules.length > 0 ? pendingModules : [
+    const finalPendingModules = parsedPending.length > 0 ? parsedPending : [
       'Edge deployment and end-to-end production telemetry synchronization',
       'Automated test coverage, edge load benchmarking and resilience checks',
       'Final academic institutional presentation & documentation for department review'
     ];
 
-    const finalKnownIssues = Array.isArray(knownIssues) && knownIssues.length > 0 ? knownIssues : [
+    const finalKnownIssues = parsedIssues.length > 0 ? parsedIssues : [
       'Throughput optimization required for high concurrency loads',
       'Device reconnect error-handling under degraded network bandwidth'
     ];
@@ -1737,7 +1748,7 @@ exports.executeProjectHandover = async (req, res) => {
         members: [],
         lastUpdated: new Date()
       },
-      { upsert: true, new: true }
+      { upsert: true, returnDocument: 'after' }
     );
 
     res.status(200).json({

@@ -31,6 +31,7 @@ import {
   Link2,
   UserCheck
 } from 'lucide-react';
+import OfficialHandoverDocumentModal from '../OfficialHandoverDocumentModal';
 
 /* ── Date formatting helpers ── */
 function formatDate(dateVal) {
@@ -113,6 +114,7 @@ export default function ProjectDetailView({
   const [isSimulatingGit, setIsSimulatingGit] = useState(false);
   const [gitSimFeedback, setGitSimFeedback] = useState('');
   const [copiedCommitSha, setCopiedCommitSha] = useState('');
+  const [showAdminDocModal, setShowAdminDocModal] = useState(false);
 
   const fetchGitEvents = async () => {
     if (!project?.projectId && !project?._id) return;
@@ -1175,6 +1177,151 @@ export default function ProjectDetailView({
         {/* RIGHT COLUMN: Team Roster & Supervisor */}
         <div className="pn-content-col">
 
+          {/* Project Continuity & Handover Lineage Panel */}
+          {(project.isContinuation || Boolean(project.previousTeam?.name) || (Array.isArray(project.handoverHistory) && project.handoverHistory.length > 0)) && (() => {
+            const latestHO = Array.isArray(project.handoverHistory) && project.handoverHistory.length > 0 ? project.handoverHistory[0] : null;
+            const fromTeam = project.previousTeam?.name || latestHO?.fromTeamName || 'Predecessor Team';
+            const fromVer = project.previousTeam?.version || latestHO?.fromVersion || 1;
+            const toVer = project.currentVersionNumber || latestHO?.toVersion || 2;
+            const baseline = project.previousTeam?.discontinuedAt || latestHO?.progressAtHandover || project.progress || 45;
+            const reason = project.previousTeam?.reason || latestHO?.discontinuationReason || 'Academic term conclusion & senior team internship migration';
+
+            return (
+              <div className="pn-panel" style={{ border: '1.5px solid #C7D2FE', background: 'linear-gradient(180deg, #FFFFFF 0%, #F5F3FF 100%)' }}>
+                <div className="pn-panel-header">
+                  <div className="pn-panel-title-group">
+                    <div style={{
+                      width: '26px',
+                      height: '26px',
+                      borderRadius: '8px',
+                      backgroundColor: '#EEF2FF',
+                      color: '#4F46E5',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      border: '1px solid #C7D2FE'
+                    }}>
+                      <GitFork className="w-3.5 h-3.5" />
+                    </div>
+                    <h3 className="pn-panel-title">Continuity & Handover Lineage</h3>
+                  </div>
+                  <span style={{
+                    fontSize: '11px',
+                    fontWeight: 700,
+                    padding: '3px 9px',
+                    borderRadius: '6px',
+                    backgroundColor: '#EEF2FF',
+                    color: '#4338CA',
+                    border: '1px solid #C7D2FE'
+                  }}>
+                    v{toVer}.0 Continuation Active
+                  </span>
+                </div>
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                  <div style={{
+                    padding: '12px 14px',
+                    backgroundColor: '#FFFFFF',
+                    borderRadius: '10px',
+                    border: '1px solid #E2E8F0',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}>
+                    <div>
+                      <div style={{ fontSize: '11px', fontWeight: 700, color: '#B91C1C', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+                        Archived Predecessor (v{fromVer}.0)
+                      </div>
+                      <div style={{ fontSize: '13.5px', fontWeight: 800, color: '#0F172A', marginTop: '2px' }}>
+                        {fromTeam}
+                      </div>
+                      <div style={{ fontSize: '11.5px', color: '#64748B', marginTop: '2px' }}>
+                        {reason}
+                      </div>
+                    </div>
+                    <div style={{ textAlign: 'right' }}>
+                      <span style={{ fontSize: '18px', fontWeight: 900, fontFamily: 'monospace', color: '#16A34A' }}>
+                        {baseline}%
+                      </span>
+                      <div style={{ fontSize: '10.5px', color: '#64748B' }}>Baseline Sealed</div>
+                    </div>
+                  </div>
+
+                  {latestHO?.packetId && (
+                    <div style={{
+                      padding: '8px 12px',
+                      backgroundColor: '#F8FAFC',
+                      borderRadius: '8px',
+                      border: '1px solid #E2E8F0',
+                      fontSize: '11.5px',
+                      color: '#475569',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between'
+                    }}>
+                      <span>Packet ID: <strong style={{ fontFamily: 'monospace', color: '#4338CA' }}>{latestHO.packetId}</strong></span>
+                      <span>{latestHO.completedModules?.length || 0} locked • {latestHO.pendingModules?.length || 0} in debt</span>
+                    </div>
+                  )}
+
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', paddingTop: '4px' }}>
+                    <button
+                      type="button"
+                      onClick={() => setShowAdminDocModal(true)}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        padding: '8px 10px',
+                        backgroundColor: '#FFFFFF',
+                        color: '#4338CA',
+                        border: '1.5px solid #C7D2FE',
+                        borderRadius: '8px',
+                        fontSize: '11.5px',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                        transition: 'all 0.15s ease'
+                      }}
+                      onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#EEF2FF'; }}
+                      onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#FFFFFF'; }}
+                      title="View printable official transition certificate"
+                    >
+                      <FileText className="w-3.5 h-3.5" />
+                      <span>Official Certificate</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={(e) => onOpenHandover && onOpenHandover(project, e)}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        padding: '8px 10px',
+                        backgroundColor: '#4F46E5',
+                        color: '#FFFFFF',
+                        border: 'none',
+                        borderRadius: '8px',
+                        fontSize: '11.5px',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                        transition: 'all 0.15s ease'
+                      }}
+                      onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#4338CA'; }}
+                      onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#4F46E5'; }}
+                      title="Inspect full repository intelligence dossier"
+                    >
+                      <Sparkles className="w-3.5 h-3.5" />
+                      <span>Handover Dossier</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            );
+          })()}
+
           {/* Assigned Team Roster Panel */}
           <div className="pn-panel">
             <div className="pn-panel-header">
@@ -1563,6 +1710,14 @@ export default function ProjectDetailView({
       </div>
 
       {/* ── 5. Delete Project Confirmation Modal ── */}
+      {/* Official Handover Document Modal */}
+      <OfficialHandoverDocumentModal
+        isOpen={showAdminDocModal}
+        onClose={() => setShowAdminDocModal(false)}
+        project={project}
+        handoverRecord={Array.isArray(project.handoverHistory) && project.handoverHistory.length > 0 ? project.handoverHistory[0] : null}
+      />
+
       {deleteModalOpen && (
         <div className="pn-modal-backdrop" onClick={() => setDeleteModalOpen(false)}>
           <div className="pn-modal-dialog" onClick={(e) => e.stopPropagation()}>

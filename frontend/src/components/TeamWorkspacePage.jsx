@@ -517,6 +517,17 @@ export default function TeamWorkspacePage({
     return false;
   }, [project, handoverRecord]);
 
+  // Derive effective handover record: prioritize persistent database handoverHistory packet, then passed prop
+  const effectiveHandoverRecord = useMemo(() => {
+    if (Array.isArray(project?.handoverHistory) && project.handoverHistory.length > 0) {
+      return project.handoverHistory[0];
+    }
+    if (handoverRecord && (handoverRecord.projectId === project?.id || handoverRecord.projectId === project?.projectId)) {
+      return handoverRecord;
+    }
+    return handoverRecord || null;
+  }, [project, handoverRecord]);
+
   // Project-scoped milestones: clean initial 0% milestones for unconfigured projects
   const projectMilestones = useMemo(() => {
     if (project?.milestones && project.milestones.length > 0) {
@@ -1052,7 +1063,7 @@ export default function TeamWorkspacePage({
                     <div style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 12.5, color: '#c4b5fd' }}>
                       <Sparkles style={{ width: 16, height: 16, color: '#a78bfa', flexShrink: 0 }} />
                       <span>
-                        <strong style={{ color: '#fff' }}>v{project.currentVersionNumber || 2}.0 Continuation Project Active:</strong> Inherited from <strong style={{ color: '#e2e8f0' }}>{project.previousTeam?.name || handoverRecord?.fromTeamName || 'Team Alpha'}</strong> at <strong>{project.previousTeam?.discontinuedAt || project.progress || 45}%</strong> completion baseline.
+                        <strong style={{ color: '#fff' }}>v{project.currentVersionNumber || 2}.0 Continuation Project Active:</strong> Inherited from <strong style={{ color: '#e2e8f0' }}>{project.previousTeam?.name || effectiveHandoverRecord?.fromTeamName || 'Team Alpha'}</strong> at <strong>{project.previousTeam?.discontinuedAt || project.progress || 45}%</strong> completion baseline.
                       </span>
                     </div>
                     <button
@@ -3053,10 +3064,10 @@ export default function TeamWorkspacePage({
                         Outgoing Version v{(project.currentVersionNumber || 2) - 1}.0 (Archived)
                       </span>
                       <div style={{ fontSize: 18, fontWeight: 800, color: '#0F172A', marginTop: 8 }}>
-                        {project.previousTeam?.name || handoverRecord?.fromTeamName || 'Team Alpha (Original)'}
+                        {project.previousTeam?.name || effectiveHandoverRecord?.fromTeamName || 'Team Alpha (Original)'}
                       </div>
                       <div style={{ fontSize: 12.5, color: '#475569', marginTop: 4, lineHeight: 1.5 }}>
-                        Discontinued at <strong style={{ color: '#0F172A' }}>{project.previousTeam?.discontinuedAt || project.progress || 45}%</strong> completion • {handoverRecord?.discontinuationReason || 'Lead transferred institution; remaining members assigned to research.'}
+                        Discontinued at <strong style={{ color: '#0F172A' }}>{project.previousTeam?.discontinuedAt || project.progress || 45}%</strong> completion • {effectiveHandoverRecord?.discontinuationReason || 'Lead transferred institution; remaining members assigned to research.'}
                       </div>
                     </div>
 
@@ -3150,7 +3161,7 @@ export default function TeamWorkspacePage({
                         </div>
 
                         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                          {(handoverRecord?.completedModules || [
+                          {(effectiveHandoverRecord?.completedModules || [
                             'Core Project Requirements Specification & Database Schema (PostgreSQL/MongoDB)',
                             'Face Enrollment Frontend UI (Student profile picture upload & preprocessing)',
                             'Base PyTorch FaceNet embedding model integration (accuracy ~94%)',
@@ -3206,7 +3217,7 @@ export default function TeamWorkspacePage({
                         </div>
 
                         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                          {(handoverRecord?.pendingModules || [
+                          {(effectiveHandoverRecord?.pendingModules || [
                             'Anti-Spoofing & Liveness Detection (Prevents photo/screen spoofing)',
                             'Edge optimization (TensorRT/ONNX Runtime for real-time 15+ FPS)',
                             'Faculty Attendance Review Dashboard & PDF Generation',
@@ -3305,7 +3316,7 @@ export default function TeamWorkspacePage({
                           borderRadius: 8,
                           border: '1px solid #EDE9FE'
                         }}>
-                          "{handoverRecord?.facultyGuidanceNotes || 'Hardware kit stored in CS Lab 3, Locker #4. Base embedding model verified. Do not rewrite from scratch — focus immediately on liveness filtering and Jetson edge optimization.'}"
+                          "{effectiveHandoverRecord?.facultyNotes || effectiveHandoverRecord?.facultyGuidanceNotes || 'Hardware kit stored in CS Lab 3, Locker #4. Base embedding model verified. Do not rewrite from scratch — focus immediately on liveness filtering and Jetson edge optimization.'}"
                         </p>
                       </div>
 
@@ -4645,14 +4656,14 @@ export default function TeamWorkspacePage({
                   <div>
                     <span style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', color: '#64748B' }}>Inherited Predecessor Baseline</span>
                     <div style={{ fontSize: '13px', fontWeight: 700, color: '#0F172A' }}>
-                      {project?.previousTeam?.name || handoverRecord?.fromTeamName || 'Previous Student Team'} (v{(project?.currentVersionNumber || 2) - 1}.0)
+                      {project?.previousTeam?.name || effectiveHandoverRecord?.fromTeamName || 'Previous Student Team'} (v{(project?.currentVersionNumber || 2) - 1}.0)
                     </div>
                   </div>
                 </div>
 
                 <div style={{ textAlign: 'right' }}>
                   <span style={{ fontSize: '20px', fontWeight: 900, fontFamily: 'monospace', color: '#16A34A' }}>
-                    {project?.previousTeam?.discontinuedAt || handoverRecord?.progressAtHandover || 75}%
+                    {project?.previousTeam?.discontinuedAt || effectiveHandoverRecord?.progressAtHandover || 75}%
                   </span>
                   <div style={{ fontSize: '10.5px', color: '#64748B' }}>Preserved Deliverables</div>
                 </div>
@@ -4686,7 +4697,7 @@ export default function TeamWorkspacePage({
                 <div>
                   <span>Your Continuation Team Access Code: </span>
                   <code style={{ fontWeight: 800, fontFamily: 'monospace', color: '#0F172A', backgroundColor: '#FFFFFF', padding: '2px 8px', borderRadius: '4px', border: '1px solid #CBD5E1' }}>
-                    {project?.teamAccessCode || handoverRecord?.newAccessCode || 'NEXUS-ODJP'}
+                    {project?.teamAccessCode || effectiveHandoverRecord?.newAccessCode || 'NEXUS-ODJP'}
                   </code>
                 </div>
                 <div style={{ fontSize: '11px', color: '#64748B' }}>
@@ -4777,7 +4788,7 @@ export default function TeamWorkspacePage({
         isOpen={showOfficialDocModal}
         onClose={() => setShowOfficialDocModal(false)}
         project={project}
-        handoverRecord={handoverRecord}
+        handoverRecord={effectiveHandoverRecord}
       />
 
     </div>
