@@ -12,8 +12,9 @@ const startTunnel = async (port) => {
     return;
   }
 
-  const domain = process.env.NGROK_DOMAIN || 'support-shy-overcook.ngrok-free.dev';
-  const authtoken = process.env.NGROK_AUTHTOKEN;
+  const rawDomain = process.env.NGROK_DOMAIN || 'support-shy-overcook.ngrok-free.dev';
+  const domain = rawDomain.trim().replace(/^https?:\/\//i, '').replace(/\/+$/, '');
+  const authtoken = (process.env.NGROK_AUTHTOKEN || '').trim();
 
   try {
     const options = {

@@ -8,7 +8,7 @@ const nodemailer = require('nodemailer');
 
 const getTransporter = () => {
   const user = (process.env.EMAIL_USER || 'projectnexus151@gmail.com').trim();
-  const pass = (process.env.EMAIL_PASS || '').trim();
+  const pass = (process.env.EMAIL_PASS || '').replace(/\s+/g, '');
 
   if (pass && pass !== '') {
     return nodemailer.createTransport({
@@ -41,7 +41,7 @@ const sendProjectInvitationEmail = async ({
 }) => {
   const clientUrl = process.env.CLIENT_URL || 'http://localhost:5173';
   const joinUrl = `${clientUrl}/join?code=${teamAccessCode}`;
-  const senderEmail = process.env.EMAIL_USER || 'projectnexus151@gmail.com';
+  const senderEmail = (process.env.EMAIL_USER || 'projectnexus151@gmail.com').trim();
   const formattedDeadline = deadline ? new Date(deadline).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : 'End of Academic Semester';
 
   const subject = `[ProjectNexus] Team Lead Invitation: ${projectTitle} (${projectId})`;

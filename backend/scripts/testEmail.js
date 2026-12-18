@@ -1,17 +1,26 @@
-require('dotenv').config();
+const path = require('path');
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
 const nodemailer = require('nodemailer');
 
 const test = async () => {
-  const user = process.env.EMAIL_USER;
-  const pass = process.env.EMAIL_PASS;
-  console.log('Testing SMTP with User:', user);
-  console.log('Pass configured:', !!pass);
+  const user = (process.env.EMAIL_USER || '').trim();
+  const pass = (process.env.EMAIL_PASS || '').trim();
+  console.log('Testing SMTP with User:', user || '(missing)');
+  console.log('Pass configured:', Boolean(pass));
+
+  if (!user || !pass) {
+    console.error('❌ Missing EMAIL_USER or EMAIL_PASS in backend/.env. Set a Gmail address and 16-character Google App Password to enable live SMTP delivery.');
+    process.exitCode = 1;
+    return;
+  }
 
   const transporter = nodemailer.createTransport({
-    service: 'gmail',
+    host: 'smtp.gmail.com',
+    port: 465,
+    secure: true,
     auth: {
-      user: user.trim(),
-      pass: pass.trim()
+      user,
+      pass
     }
   });
 

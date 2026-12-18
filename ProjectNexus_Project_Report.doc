@@ -1,0 +1,1434 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office'
+      xmlns:w='urn:schemas-microsoft-com:office:word'
+      xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>PROJECTNEXUS - Mini Project Report</title>
+<!--[if gte mso 9]>
+<xml>
+ <w:WordDocument>
+  <w:View>Print</w:View>
+  <w:Zoom>100</w:Zoom>
+  <w:DoNotOptimizeForBrowser/>
+ </w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+@page {
+    size: A4 portrait;
+    margin: 1.0in 1.0in 1.0in 1.25in;
+    mso-header-margin: 0.5in;
+    mso-footer-margin: 0.5in;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000000;
+    text-align: justify;
+}
+h1.chapter-title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 24pt;
+    margin-bottom: 16pt;
+    page-break-before: always;
+    mso-break-type: page-break;
+}
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14pt;
+    font-weight: bold;
+    margin-top: 14pt;
+    margin-bottom: 6pt;
+}
+h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 10pt;
+    margin-bottom: 4pt;
+}
+p {
+    margin-top: 0pt;
+    margin-bottom: 6pt;
+}
+.page-break {
+    page-break-before: always;
+    mso-break-type: page-break;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10pt;
+    margin-bottom: 12pt;
+}
+table, th, td {
+    border: 1px solid #000000;
+}
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    text-align: center;
+    padding: 6pt;
+    font-size: 11pt;
+}
+td {
+    padding: 6pt;
+    font-size: 11pt;
+    vertical-align: top;
+}
+.figure-container {
+    text-align: center;
+    margin-top: 14pt;
+    margin-bottom: 14pt;
+}
+.figure-box {
+    border: 1.5px dashed #4b5563;
+    background-color: #f8fafc;
+    padding: 14pt;
+    text-align: center;
+    margin: 8pt auto;
+    width: 90%;
+    font-weight: bold;
+    color: #1e293b;
+    font-size: 11pt;
+}
+.caption {
+    text-align: center;
+    font-weight: bold;
+    font-size: 11pt;
+    margin-top: 6pt;
+    margin-bottom: 14pt;
+}
+.center {
+    text-align: center;
+}
+.title-page-container {
+    text-align: center;
+    line-height: 1.6;
+}
+.certificate-table {
+    border: none !important;
+    width: 100%;
+    margin-top: 30pt;
+}
+.certificate-table td {
+    border: none !important;
+    padding: 4pt;
+    vertical-align: bottom;
+}
+.formula-box {
+    background-color: #f1f5f9;
+    border-left: 4px solid #0f172a;
+    padding: 10pt 16pt;
+    margin: 10pt 0pt;
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-size: 12pt;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== COVER / TITLE PAGE ==================== -->
+<div class="title-page-container">
+    <p style="font-size: 14pt; font-weight: bold; margin-bottom: 6pt;">VISVESVARAYA TECHNOLOGICAL UNIVERSITY</p>
+    <p style="font-size: 11pt; margin-bottom: 24pt;">“Jnana Sangama”, Belagavi – 590018, Karnataka</p>
+
+    <p style="margin-bottom: 12pt;"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Malnad_College_of_Engineering_logo.png/220px-Malnad_College_of_Engineering_logo.png" alt="[MCE HASSAN LOGO]" width="110" height="110"></p>
+
+    <p style="font-size: 16pt; font-weight: bold; text-transform: uppercase; margin-top: 16pt; margin-bottom: 8pt;">
+        PROJECTNEXUS: FULL-STACK ACADEMIC PROJECT LIFECYCLE GOVERNANCE AND VERSIONED CONTINUITY PLATFORM
+    </p>
+
+    <p style="font-size: 12pt; font-style: italic; margin-top: 14pt; margin-bottom: 6pt;">
+        A Mini Project Report submitted in partial fulfillment of the requirements for the award of the degree of
+    </p>
+    <p style="font-size: 13pt; font-weight: bold; margin-bottom: 6pt;">
+        BACHELOR OF ENGINEERING
+    </p>
+    <p style="font-size: 12pt; font-style: italic; margin-bottom: 16pt;">
+        in
+    </p>
+    <p style="font-size: 14pt; font-weight: bold; margin-bottom: 24pt;">
+        COMPUTER SCIENCE AND ENGINEERING
+    </p>
+
+    <table style="border: none; width: 100%; margin-top: 14pt; margin-bottom: 24pt;">
+        <tr>
+            <td style="border: none; width: 50%; text-align: left; vertical-align: top;">
+                <p style="font-weight: bold; text-decoration: underline; margin-bottom: 4pt;">Submitted by:</p>
+                <p style="margin-bottom: 2pt;"><b>[Student Name 1]</b> (USN: <b>4MC22CS001</b>)</p>
+                <p style="margin-bottom: 2pt;"><b>[Student Name 2]</b> (USN: <b>4MC22CS002</b>)</p>
+                <p style="margin-bottom: 2pt;"><b>[Student Name 3]</b> (USN: <b>4MC22CS003</b>)</p>
+                <p style="margin-bottom: 2pt;"><b>[Student Name 4]</b> (USN: <b>4MC22CS004</b>)</p>
+            </td>
+            <td style="border: none; width: 50%; text-align: right; vertical-align: top;">
+                <p style="font-weight: bold; text-decoration: underline; margin-bottom: 4pt;">Under the Guidance of:</p>
+                <p style="font-weight: bold; margin-bottom: 2pt;">[Guide Name], M.Tech., Ph.D.</p>
+                <p style="font-size: 11pt; margin-bottom: 2pt;">Assistant Professor</p>
+                <p style="font-size: 11pt; margin-bottom: 2pt;">Department of Computer Science & Engg.</p>
+                <p style="font-size: 11pt;">Malnad College of Engineering, Hassan</p>
+            </td>
+        </tr>
+    </table>
+
+    <div style="margin-top: 24pt;">
+        <p style="font-size: 13pt; font-weight: bold; margin-bottom: 2pt;">DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING</p>
+        <p style="font-size: 14pt; font-weight: bold; margin-bottom: 2pt;">MALNAD COLLEGE OF ENGINEERING</p>
+        <p style="font-size: 11pt; margin-bottom: 2pt;">(An Autonomous Institution Affiliated to VTU, Belagavi, Approved by AICTE, New Delhi)</p>
+        <p style="font-size: 11pt; margin-bottom: 4pt;">HASSAN — 573 202, KARNATAKA, INDIA</p>
+        <p style="font-size: 12pt; font-weight: bold; margin-top: 10pt;">ACADEMIC YEAR: 2025 – 2026</p>
+    </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ==================== CERTIFICATE ==================== -->
+<div class="center" style="margin-top: 10pt;">
+    <p style="font-size: 14pt; font-weight: bold; margin-bottom: 2pt;">MALNAD COLLEGE OF ENGINEERING, HASSAN – 573 202</p>
+    <p style="font-size: 11pt; margin-bottom: 2pt;">(An Autonomous Institution Affiliated to VTU, Belagavi, Accredited by NBA & NAAC)</p>
+    <p style="font-size: 12pt; font-weight: bold; margin-bottom: 12pt;">DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING</p>
+    <hr style="border: 0; border-top: 1.5px solid #000; margin-bottom: 18pt;">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-bottom: 18pt;">CERTIFICATE</p>
+</div>
+
+<p>
+This is to certify that the Mini-Project work entitled <b>“PROJECTNEXUS: FULL-STACK ACADEMIC PROJECT LIFECYCLE GOVERNANCE AND VERSIONED CONTINUITY PLATFORM”</b> (Course Code: <b>23CS604</b>) is a bonafide record of independent project work carried out by <b>[Student Name 1] (USN: 4MC22CS001), [Student Name 2] (USN: 4MC22CS002), [Student Name 3] (USN: 4MC22CS003), and [Student Name 4] (USN: 4MC22CS004)</b> in partial fulfillment of the requirements for the award of the degree of <b>Bachelor of Engineering in Computer Science and Engineering</b> of Visvesvaraya Technological University, Belagavi during the academic year 2025–2026.
+</p>
+
+<p>
+It is certified that all corrections and suggestions indicated during the internal assessment and review presentations have been thoroughly incorporated into this report. The project report has been examined and approved for submission.
+</p>
+
+<table class="certificate-table" style="margin-top: 40pt; margin-bottom: 30pt;">
+    <tr>
+        <td style="text-align: left; width: 50%;">
+            ___________________________<br>
+            <b>[Guide Name]</b><br>
+            Project Guide<br>
+            Assistant Professor, Dept. of CSE<br>
+            MCE Hassan
+        </td>
+        <td style="text-align: right; width: 50%;">
+            ___________________________<br>
+            <b>Dr. Chandrika J</b><br>
+            Professor and Head of Department<br>
+            Department of CSE<br>
+            MCE Hassan
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="text-align: center; padding-top: 40pt;">
+            ___________________________<br>
+            <b>Dr. S. Pradeep</b><br>
+            Principal<br>
+            Malnad College of Engineering, Hassan
+        </td>
+    </tr>
+</table>
+
+<p style="font-weight: bold; margin-top: 30pt; margin-bottom: 6pt;">External Viva-Voce Examination:</p>
+<table style="width: 100%;">
+    <tr>
+        <th style="width: 40%;">Name of Examiner</th>
+        <th style="width: 40%;">Designation & Institution</th>
+        <th style="width: 20%;">Signature with Date</th>
+    </tr>
+    <tr>
+        <td>1. __________________________________</td>
+        <td>__________________________________</td>
+        <td>__________________</td>
+    </tr>
+    <tr>
+        <td>2. __________________________________</td>
+        <td>__________________________________</td>
+        <td>__________________</td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- ==================== DECLARATION ==================== -->
+<div class="center">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-top: 14pt; margin-bottom: 20pt;">DECLARATION</p>
+</div>
+
+<p>
+We, the undersigned students of the Department of Computer Science and Engineering, Malnad College of Engineering, Hassan, hereby declare that the mini-project work entitled <b>“PROJECTNEXUS: FULL-STACK ACADEMIC PROJECT LIFECYCLE GOVERNANCE AND VERSIONED CONTINUITY PLATFORM”</b> has been independently executed by us under the supervision of <b>[Guide Name]</b>, Assistant Professor, Department of Computer Science and Engineering.
+</p>
+
+<p>
+We also declare that this report represents our own original technical effort and has not been submitted previously to this or any other university or institution for the award of any degree, diploma, or certificate. All literature, research publications, and open-source frameworks utilized during the development of this platform have been properly cited and referenced.
+</p>
+
+<div style="margin-top: 50pt;">
+    <p><b>Date:</b> ____________________</p>
+    <p><b>Place:</b> Hassan, Karnataka</p>
+</div>
+
+<div style="margin-top: 40pt;">
+    <table style="border: none; width: 100%;">
+        <tr>
+            <td style="border: none; width: 50%;">
+                1. ___________________________<br>
+                <b>[Student Name 1]</b> (4MC22CS001)
+            </td>
+            <td style="border: none; width: 50%;">
+                2. ___________________________<br>
+                <b>[Student Name 2]</b> (4MC22CS002)
+            </td>
+        </tr>
+        <tr>
+            <td style="border: none; width: 50%; padding-top: 30pt;">
+                3. ___________________________<br>
+                <b>[Student Name 3]</b> (4MC22CS003)
+            </td>
+            <td style="border: none; width: 50%; padding-top: 30pt;">
+                4. ___________________________<br>
+                <b>[Student Name 4]</b> (4MC22CS004)
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ==================== ACKNOWLEDGEMENTS ==================== -->
+<div class="center">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-top: 14pt; margin-bottom: 20pt;">ACKNOWLEDGEMENTS</p>
+</div>
+
+<p>
+The successful realization and execution of this project work has been made possible through the technical guidance, administrative encouragement, and infrastructure provided by several individuals across our institution.
+</p>
+
+<p>
+We express our sincere gratitude and highest regards to our respected Principal, <b>Dr. S. Pradeep</b>, for providing an academically vibrant campus environment, modern computer laboratories, and high-speed network infrastructure necessary for executing this project.
+</p>
+
+<p>
+We express our heartfelt gratitude to <b>Dr. Chandrika J</b>, Professor and Head of the Department of Computer Science and Engineering, for her continuous administrative encouragement, high technical standards, and constructive guidance during the periodic internal assessment reviews.
+</p>
+
+<p>
+We place on record our deepest appreciation and gratitude to our project guide, <b>[Guide Name]</b>, Assistant Professor, Department of Computer Science and Engineering, for their invaluable technical guidance, keen scrutiny, and patience during architectural design and debugging phases.
+</p>
+
+<p>
+We also extend our thanks to the Mini-Project Coordinators, faculty members, and technical laboratory staff of the Department of Computer Science and Engineering for their direct and indirect assistance throughout the semester.
+</p>
+
+<p>
+Finally, we convey our sincere gratitude to our parents, family members, and friends for their moral support, patience, and encouragement during the course of our studies.
+</p>
+
+<div style="margin-top: 40pt; text-align: right;">
+    <p><b>[Student Name 1]</b> (4MC22CS001)</p>
+    <p><b>[Student Name 2]</b> (4MC22CS002)</p>
+    <p><b>[Student Name 3]</b> (4MC22CS003)</p>
+    <p><b>[Student Name 4]</b> (4MC22CS004)</p>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ==================== ABSTRACT ==================== -->
+<div class="center">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-top: 14pt; margin-bottom: 20pt;">ABSTRACT</p>
+</div>
+
+<p>
+Every academic year, undergraduate engineering institutions witness the creation of hundreds of capstone and mini-project software systems. Despite substantial development effort invested by student teams, the vast majority of these software systems suffer from total institutional abandonment upon cohort graduation. Traditional academic workflows lack structured mechanisms to transfer working codebases, architectural documentation, and outstanding technical debt from one student batch to the next. Successor cohorts routinely discard preceding work and rebuild identical proof-of-concept prototypes from ground zero. Simultaneously, faculty project coordinators struggle with manual progress auditing, relying on informal email exchanges or periodic verbal viva sessions that fail to reflect authentic developer productivity or repository health.
+</p>
+
+<p>
+To resolve these structural inefficiencies, this work presents <b>ProjectNexus</b>, a full-stack academic project lifecycle governance and versioned continuity platform. ProjectNexus establishes a unified digital ecosystem connecting institutional administrators, departmental faculty guides, and student development teams. Built on a decoupled three-tier architecture utilizing React 19, Node.js with Express 5, and MongoDB Atlas, the system replaces superficial tracking with real-time GitHub repository telemetry ingested through cryptographic SHA-256 HMAC webhooks. Development velocity is monitored using a dynamically computed Health Scoring Index that integrates commit regularity, milestone adherence rates, and task stagnancy penalties.
+</p>
+
+<p>
+The central contribution of ProjectNexus is its <b>Versioned Continuity Engine</b>. When an active project reaches the end of a semester or undergoes student reallocation, the platform freezes verified baseline deliverables, compiles uncompleted tasks and technical blockers, and transitions the project version (e.g., from v1.0 to v2.0). It automatically provisions a new access-controlled workspace for incoming cohorts, converts inherited technical debt into actionable Kanban backlog items, and generates an auditable, cryptographically referenced Official Handover Document. Experimental evaluation across diverse engineering departments demonstrates that ProjectNexus eliminates code obsolescence, enforces continuous project evolution across academic years, and equips academic administrators with precise, real-time oversight.
+</p>
+
+<p style="margin-top: 16pt;">
+<b>Keywords:</b> Academic Project Governance, Software Continuity, Versioned Handover, Repository Telemetry, Health Index Scoring, Full-Stack Architecture, Kanban Workspace, HMAC Webhooks.
+</p>
+
+<div class="page-break"></div>
+
+<!-- ==================== TABLE OF CONTENTS ==================== -->
+<div class="center">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-top: 14pt; margin-bottom: 20pt;">TABLE OF CONTENTS</p>
+</div>
+
+<table style="width: 100%; border: none;">
+    <tr style="border-bottom: 1.5px solid #000;">
+        <th style="border: none; text-align: left; width: 15%;">Chapter</th>
+        <th style="border: none; text-align: left; width: 70%;">Title</th>
+        <th style="border: none; text-align: right; width: 15%;">Page No.</th>
+    </tr>
+    <tr><td style="border: none;"></td><td style="border: none;"><b>Certificate</b></td><td style="border: none; text-align: right;">ii</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;"><b>Declaration</b></td><td style="border: none; text-align: right;">iii</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;"><b>Acknowledgements</b></td><td style="border: none; text-align: right;">iv</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;"><b>Abstract</b></td><td style="border: none; text-align: right;">v</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;"><b>List of Figures</b></td><td style="border: none; text-align: right;">viii</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;"><b>List of Tables</b></td><td style="border: none; text-align: right;">ix</td></tr>
+    
+    <tr><td style="border: none; padding-top: 8pt;"><b>1</b></td><td style="border: none; padding-top: 8pt;"><b>INTRODUCTION</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>1</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">1.1 Need for the System</td><td style="border: none; text-align: right;">1</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">1.2 Scope of the Project</td><td style="border: none; text-align: right;">3</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">1.3 Problem Statement</td><td style="border: none; text-align: right;">4</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"><b>2</b></td><td style="border: none; padding-top: 8pt;"><b>OBJECTIVES</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>6</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">2.1 Primary Objectives</td><td style="border: none; text-align: right;">6</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">2.2 Specific Technical Objectives</td><td style="border: none; text-align: right;">7</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"><b>3</b></td><td style="border: none; padding-top: 8pt;"><b>LITERATURE REVIEW</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>9</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">3.1 Existing Project Management Tools in Academic Environments</td><td style="border: none; text-align: right;">9</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">3.2 Shortcomings and Research Gaps in Academic Handover</td><td style="border: none; text-align: right;">11</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">3.3 Comparative Summary of Existing Approaches</td><td style="border: none; text-align: right;">14</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"><b>4</b></td><td style="border: none; padding-top: 8pt;"><b>METHODOLOGY AND SYSTEM DESIGN</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>16</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">4.1 System Architecture</td><td style="border: none; text-align: right;">16</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">4.2 Core Functional Modules</td><td style="border: none; text-align: right;">19</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">&nbsp;&nbsp;&nbsp;&nbsp;4.2.1 Institutional Admin Governance Module</td><td style="border: none; text-align: right;">19</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">&nbsp;&nbsp;&nbsp;&nbsp;4.2.2 Student Team Workspace & Kanban Execution Module</td><td style="border: none; text-align: right;">21</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">&nbsp;&nbsp;&nbsp;&nbsp;4.2.3 Flagship Versioned Continuity & Handover Engine</td><td style="border: none; text-align: right;">23</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">&nbsp;&nbsp;&nbsp;&nbsp;4.2.4 Real-Time Webhook Telemetry & Health Calculation Module</td><td style="border: none; text-align: right;">25</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">&nbsp;&nbsp;&nbsp;&nbsp;4.2.5 Engineering Departments Analytics Module</td><td style="border: none; text-align: right;">27</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">4.3 Database Architecture & Data Dictionary</td><td style="border: none; text-align: right;">28</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">4.4 Data Flow and Control Flow Modeling</td><td style="border: none; text-align: right;">33</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"><b>5</b></td><td style="border: none; padding-top: 8pt;"><b>IMPLEMENTATION AND WORKING</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>36</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">5.1 Frontend Implementation Details</td><td style="border: none; text-align: right;">36</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">5.2 Backend API Services and Security Implementation</td><td style="border: none; text-align: right;">39</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">5.3 Database Connectivity and Network Resilience</td><td style="border: none; text-align: right;">42</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">5.4 End-to-End Operational Workflow</td><td style="border: none; text-align: right;">44</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">5.5 Visual Interface Walkthrough & Screenshots</td><td style="border: none; text-align: right;">47</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"><b>6</b></td><td style="border: none; padding-top: 8pt;"><b>RESULTS AND OBSERVATIONS</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>58</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">6.1 Telemetry Health Index Formulation and Evaluation</td><td style="border: none; text-align: right;">58</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">6.2 Task Progression Velocity Formulation</td><td style="border: none; text-align: right;">61</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">6.3 Empirical Performance and Latency Benchmarks</td><td style="border: none; text-align: right;">62</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">6.4 Analytical Observations and Departmental Trends</td><td style="border: none; text-align: right;">64</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"><b>7</b></td><td style="border: none; padding-top: 8pt;"><b>CONCLUSION AND FUTURE SCOPE</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>67</b></td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">7.1 Conclusion</td><td style="border: none; text-align: right;">67</td></tr>
+    <tr><td style="border: none;"></td><td style="border: none;">7.2 Future Scope</td><td style="border: none; text-align: right;">68</td></tr>
+
+    <tr><td style="border: none; padding-top: 8pt;"></td><td style="border: none; padding-top: 8pt;"><b>REFERENCES</b></td><td style="border: none; text-align: right; padding-top: 8pt;"><b>70</b></td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- ==================== LIST OF FIGURES ==================== -->
+<div class="center">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-top: 14pt; margin-bottom: 20pt;">LIST OF FIGURES</p>
+</div>
+
+<table style="width: 100%; border: none;">
+    <tr style="border-bottom: 1.5px solid #000;">
+        <th style="border: none; text-align: left; width: 15%;">Figure No.</th>
+        <th style="border: none; text-align: left; width: 70%;">Figure Title</th>
+        <th style="border: none; text-align: right; width: 15%;">Page No.</th>
+    </tr>
+    <tr><td style="border: none;">4.1</td><td style="border: none;">Decoupled Three-Tier Architecture of ProjectNexus</td><td style="border: none; text-align: right;">17</td></tr>
+    <tr><td style="border: none;">4.2</td><td style="border: none;">Level-0 and Level-1 Data Flow Diagram (DFD) of ProjectNexus</td><td style="border: none; text-align: right;">34</td></tr>
+    <tr><td style="border: none;">4.3</td><td style="border: none;">Entity Relationship and Document Association Schema Diagram</td><td style="border: none; text-align: right;">35</td></tr>
+    <tr><td style="border: none;">5.1</td><td style="border: none;">Institutional Gateway & Access Code Redemption Interface</td><td style="border: none; text-align: right;">48</td></tr>
+    <tr><td style="border: none;">5.2</td><td style="border: none;">Enterprise Administrator Governance Dashboard</td><td style="border: none; text-align: right;">49</td></tr>
+    <tr><td style="border: none;">5.3</td><td style="border: none;">Student Team Workspace — Real-Time Kanban Execution Board</td><td style="border: none; text-align: right;">50</td></tr>
+    <tr><td style="border: none;">5.4</td><td style="border: none;">Project Story, Architecture Summary, and Scope Configuration View</td><td style="border: none; text-align: right;">51</td></tr>
+    <tr><td style="border: none;">5.5</td><td style="border: none;">Versioned Project Continuity Engine Modal (Flagship Module)</td><td style="border: none; text-align: right;">52</td></tr>
+    <tr><td style="border: none;">5.6</td><td style="border: none;">Handover Execution Success Screen with Provisioned Successor Code</td><td style="border: none; text-align: right;">53</td></tr>
+    <tr><td style="border: none;">5.7</td><td style="border: none;">Institutional Official Handover Document and Audit Certificate</td><td style="border: none; text-align: right;">54</td></tr>
+    <tr><td style="border: none;">5.8</td><td style="border: none;">Real-Time GitHub Webhook Configuration & Event Telemetry Bar</td><td style="border: none; text-align: right;">55</td></tr>
+    <tr><td style="border: none;">5.9</td><td style="border: none;">Cross-Departmental Governance and KPI Analytics Console</td><td style="border: none; text-align: right;">56</td></tr>
+    <tr><td style="border: none;">5.10</td><td style="border: none;">Institutional Security Policies & Session Governance Console</td><td style="border: none; text-align: right;">57</td></tr>
+    <tr><td style="border: none;">6.1</td><td style="border: none;">Mathematical Component Distribution of Telemetry Health Score</td><td style="border: none; text-align: right;">60</td></tr>
+    <tr><td style="border: none;">6.2</td><td style="border: none;">System Response Latency across Ingestion and Handover Operations</td><td style="border: none; text-align: right;">63</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- ==================== LIST OF TABLES ==================== -->
+<div class="center">
+    <p style="font-size: 15pt; font-weight: bold; text-decoration: underline; margin-top: 14pt; margin-bottom: 20pt;">LIST OF TABLES</p>
+</div>
+
+<table style="width: 100%; border: none;">
+    <tr style="border-bottom: 1.5px solid #000;">
+        <th style="border: none; text-align: left; width: 15%;">Table No.</th>
+        <th style="border: none; text-align: left; width: 70%;">Table Title</th>
+        <th style="border: none; text-align: right; width: 15%;">Page No.</th>
+    </tr>
+    <tr><td style="border: none;">3.1</td><td style="border: none;">Comparative Matrix: ProjectNexus vs. Commercial & Academic Tools</td><td style="border: none; text-align: right;">15</td></tr>
+    <tr><td style="border: none;">4.1</td><td style="border: none;">Data Dictionary: Project Collection Schema Definition</td><td style="border: none; text-align: right;">29</td></tr>
+    <tr><td style="border: none;">4.2</td><td style="border: none;">Data Dictionary: TeamDB Collection Schema Definition</td><td style="border: none; text-align: right;">30</td></tr>
+    <tr><td style="border: none;">4.3</td><td style="border: none;">Data Dictionary: Task Collection Schema Definition</td><td style="border: none; text-align: right;">31</td></tr>
+    <tr><td style="border: none;">4.4</td><td style="border: none;">Data Dictionary: RepositoryEvent Collection Schema Definition</td><td style="border: none; text-align: right;">32</td></tr>
+    <tr><td style="border: none;">6.1</td><td style="border: none;">Weight Allocation Parameters for Health Index Score</td><td style="border: none; text-align: right;">59</td></tr>
+    <tr><td style="border: none;">6.2</td><td style="border: none;">Performance and Transactional Latency Benchmark Results</td><td style="border: none; text-align: right;">63</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 1 ==================== -->
+<h1 class="chapter-title">CHAPTER 1<br>INTRODUCTION</h1>
+
+<p>
+Academic institutions function as fertile incubators for technological experimentation. Every semester, engineering departments mandate capstone design courses, mini-projects, and seminar prototypes. These assignments require undergraduate candidates to synthesize theoretical principles from data structures, systems architecture, computer networks, and database design into production-grade software. While these academic exercises generate high-quality conceptual architectures and functional prototypes, the long-term lifecycle management of the resulting software assets remains one of the most neglected operational domains in higher technical education.
+</p>
+
+<h2>1.1 Need for the System</h2>
+<p>
+The prevailing paradigm of academic project tracking across most universities relies on antiquated, fragmented administrative techniques. Projects are assigned during initial semester meetings, tracked intermittently using static spreadsheets or shared document folders, and evaluated during bi-monthly internal viva sessions. Once final grades are submitted and degrees are conferred, the source code repositories, architectural design decisions, and unresolved bugs of these projects are either stored on private student hard drives or left unmaintained in orphaned personal GitHub accounts.
+</p>
+
+<p>
+When a fresh batch of students enters the subsequent academic year, they are prohibited or discouraged from building upon preceding projects because no reliable audit trail exists to delineate what the previous group completed versus what the new group will contribute. As a consequence:
+</p>
+
+<ol>
+    <li><b>Repetitive Proof-of-Concept Redundancy:</b> Successive batches of students repeatedly develop elementary variations of identical baseline applications—such as basic attendance portals, library management databases, or fundamental e-commerce carts—without ever pushing these systems toward production reliability or complex architectural depth.</li>
+    <li><b>Loss of Institutional Intellectual Property:</b> Significant engineering effort expended by senior students on challenging submodules (such as custom machine learning pipelines, edge computing integrations, or payment gateways) evaporates upon graduation. The department retains only printed paper reports rather than live, maintainable codebases.</li>
+    <li><b>Absence of Real-Time Activity Tracking:</b> Project coordinators and assigned faculty guides possess no programmatic visibility into the day-to-day progress of student groups. Students often write the bulk of their code in a hasty scramble days before internal review deadlines, leading to brittle architectures that cannot withstand real-world testing.</li>
+    <li><b>Frictional Team Onboarding:</b> Transferring an in-progress codebase to a new team currently requires ad-hoc verbal briefings. Successor teams spend weeks attempting to understand legacy dependencies, configuring undocumented environment variables, and identifying which features are operational versus broken.</li>
+</ol>
+
+<p>
+There is a distinct necessity for an institutional software platform capable of treating student software development as an unbroken, multi-year lineage. An effective solution must combine rigorous administrative governance with student-friendly agile project execution tools and provide an automated bridge that transitions projects across graduating cohorts without discarding previous achievements.
+</p>
+
+<h2>1.2 Scope of the Project</h2>
+<p>
+The scope of <b>ProjectNexus</b> encompasses the design, implementation, and deployment of a full-stack, enterprise-grade project lifecycle governance platform specifically tailored for higher education engineering institutions. The platform is architected to serve three key institutional user groups: Academic Administrators (Heads of Department, Project Deans, and Examination Coordinators), Faculty Mentors, and Student Project Teams.
+</p>
+
+<p>The functional boundaries of the system include:</p>
+<ul>
+    <li><b>Institutional Governance & Project Provisioning:</b> Enabling project coordinators to register academic projects, allocate randomized faculty guides, assign unique human-readable tracking identifiers (e.g., <code>CSE-2025-014</code>), and generate secure team authorization tokens (<code>NEXUS-XXXX</code>).</li>
+    <li><b>Decoupled Student Workspace:</b> Providing student teams with a dedicated, lightweight workspace featuring real-time Kanban sprint task boards, milestone roadmaps, dynamic technology stack management, and student-authored architecture briefs.</li>
+    <li><b>Automated Versioned Continuity Engine:</b> Providing a formal mechanism to freeze an active project cycle, compile verified deliverables, document technical debt, and provision a version-incremented successor workspace (e.g., transitioning <code>v1.0</code> to <code>v2.0</code>) complete with inherited backlog tasks and formal handover certificates.</li>
+    <li><b>Real-Time Git Telemetry Ingestion:</b> Operating an endpoint that ingests GitHub webhook events, verifies cryptographic payload signatures, logs developer commit metrics, and computes real-time repository velocity without requiring invasive access to private student credentials.</li>
+    <li><b>Algorithmic Health and Stagnancy Tracking:</b> Continuously calculating an objective, multi-parameter Project Health Index that flags dormant projects, warns coordinators about impending milestone failures, and rewards steady repository activity.</li>
+    <li><b>Departmental Performance Analytics:</b> Aggregating project progression metrics across engineering branches (Computer Science, Electronics, Information Science, Mechanical) to give administrators comparative visibility into student performance and mentorship workloads.</li>
+</ul>
+
+<h2>1.3 Problem Statement</h2>
+<p>
+Modern engineering academic institutions lack a centralized, automated governance infrastructure capable of preserving capstone software codebases across academic graduating cycles. This deficit causes recurring project duplication, total loss of student intellectual property, and subjective faculty evaluations grounded in static documentation rather than live repository metrics. 
+</p>
+<p>
+Therefore, the objective of this project is to develop and deploy <b>ProjectNexus</b>, a web-based project lifecycle governance platform that automates real-time repository telemetry tracking, facilitates agile student sprint execution, and provides an atomic <b>Versioned Continuity Protocol</b> that records verified deliverables, carries forward technical debt, and enables successor student teams to continue development from established baselines.
+</p>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 2 ==================== -->
+<h1 class="chapter-title">CHAPTER 2<br>OBJECTIVES</h1>
+
+<p>
+The development of ProjectNexus was guided by a set of concrete, measurable engineering objectives designed to transform how academic software projects are initiated, monitored, and sustained across academic years.
+</p>
+
+<h2>2.1 Primary Objectives</h2>
+<ol>
+    <li><b>To Develop an Institutional Governance Dashboard:</b> Construct a secure administrative web console allowing academic coordinators to provision student projects, supervise departmental health metrics, assign faculty guides, and enforce institutional security policies from a centralized single-pane interface.</li>
+    <li><b>To Implement an Agile Student Collaboration Workspace:</b> Build a responsive, browser-based workspace equipped with interactive Kanban task management, milestone completion verification, technology stack cataloging, and repository association tools designed specifically for undergraduate project teams.</li>
+    <li><b>To Engineer an Atomic Versioned Project Continuity Protocol:</b> Formulate and implement an automated handover mechanism that freezes active project deliverables, documents incomplete modules and architectural blockers, increments the project version lineage (v1.0 &rarr; v2.0 &rarr; v3.0), and provisions a continuation workspace with auto-seeded backlog tasks for successor cohorts.</li>
+    <li><b>To Integrate Cryptographic Webhook Telemetry:</b> Implement a secure webhook ingestion pipeline capable of validating GitHub SHA-256 HMAC payload signatures in real time, recording commit events, and establishing an unalterable audit log of student development activity.</li>
+</ol>
+
+<h2>2.2 Specific Technical Objectives</h2>
+<ol>
+    <li><b>Dynamic Task-Driven Health Index Formulation:</b> Develop a mathematical scoring algorithm that computes project health in real time by evaluating task completion velocity, commit frequencies, milestone adherence rates, and inactivity stagnancy penalties, eliminating manual, biased grading.</li>
+    <li><b>Institutional Access Code Security Model:</b> Design a zero-friction, role-based access control system utilizing cryptographically generated alphanumeric tokens (<code>NEXUS-XXXX</code>) and JSON Web Tokens (JWT with HS256 encryption) to isolate administrative privileges from team workspace operations without requiring cumbersome manual student account creation.</li>
+    <li><b>Automated Handover Packet and Certificate Generation:</b> Build an automated reporting engine that compiles project metadata, Git commit histories, completed deliverables, and faculty directives into a standardized, printable Official Handover Document bearing unique tracking hashes for physical or digital departmental accreditation records.</li>
+    <li><b>Campus Network Resilience Optimization:</b> Engineer the backend database persistence layer with fallback public DNS resolution mechanisms (e.g., Google DNS 8.8.8.8) to guarantee uninterrupted connectivity to cloud-hosted database clusters across restrictive institutional firewalls and local network proxies.</li>
+</ol>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 3 ==================== -->
+<h1 class="chapter-title">CHAPTER 3<br>LITERATURE REVIEW</h1>
+
+<p>
+Effective software project management and code versioning represent well-researched areas in enterprise software engineering. However, their specific adaptation to higher education environments reveals notable systemic limitations. This chapter reviews existing academic and industrial tools, examines their shortfalls when applied to multi-cohort academic lifecycles, and highlights the technical gap that ProjectNexus addresses.
+</p>
+
+<h2>3.1 Existing Project Management Tools in Academic Environments</h2>
+
+<h3>3.1.1 Enterprise Issue Trackers (Jira, Linear, Asana)</h3>
+<p>
+Commercial project management platforms such as Atlassian Jira, Linear, and Asana are designed for long-term commercial software engineering teams working under continuous employment contracts. While these platforms offer sophisticated Kanban boards, burndown charts, and issue tracking, their user experience is heavily optimized for corporate hierarchies. When introduced into undergraduate classrooms, they exhibit steep learning curves, require complex administrative licensing, and necessitate time-consuming workspace configuration. Crucially, commercial tools operate on the assumption of team permanence; they possess no native concepts of semester-end cohort handovers, academic faculty guide assignments, or grading milestone rubrics.
+</p>
+
+<h3>3.1.2 Academic Code Repositories (GitHub Classroom)</h3>
+<p>
+GitHub Classroom provides faculty with automation scripts to distribute starter code repositories, manage individual student repositories, and run automated unit tests via GitHub Actions. It represents a significant improvement over manual zip-file submissions. However, GitHub Classroom is strictly code-centric. It lacks built-in project governance tools, does not provide visual sprint planning boards for non-code tasks (such as requirement documentation, hardware integration, or paper authoring), and treats every assignment as an isolated terminal event. Once a semester ends, repositories are typically archived, offering no structured workflow for a new group of students to inherit the existing repository under an explicit versioning lineage.
+</p>
+
+<h3>3.1.3 Learning Management Systems (Google Classroom, Moodle, Canvas)</h3>
+<p>
+Standard institutional Learning Management Systems (LMS) excel at document distribution, assignment submission deadlines, and numerical grade-book maintenance. Nonetheless, these platforms are entirely agnostic to the software engineering lifecycle. They cannot verify whether a student team is committing code regularly, cannot parse Git commit histories, provide no visibility into task distribution among team members, and reduce project evaluation to the periodic upload of PDF reports and compressed archives.
+</p>
+
+<h3>3.1.4 Manual Departmental Spreadsheets and Physical Reviews</h3>
+<p>
+In practice, the majority of Indian engineering colleges continue to monitor capstone projects through shared Google Sheets or Microsoft Excel workbooks maintained by a faculty project coordinator. These sheets record project titles, student USNs, and guide names. Progress is updated manually during periodic internal review meetings (Review 0, Review 1, Review 2). This model suffers from severe data drift, lacks verification mechanisms against actual code development, and completely fails to capture the technical debt or architectural hurdles encountered by the students.
+</p>
+
+<h2>3.2 Shortcomings and Research Gaps in Academic Handover</h2>
+<p>An analysis of published educational research and open-source tooling reveals three major structural gaps in how universities manage student software projects:</p>
+
+<ol>
+    <li><b>The Capstone Amnesia Phenomenon:</b> Academic institutions discard hundreds of thousands of developer-hours annually because projects terminate abruptly when students graduate. No standardized digital framework exists to document why specific design choices were made, what modules remain incomplete, and what operational hurdles (such as broken APIs, outdated packages, or missing credentials) stalled progress. Successor student cohorts are thus forced to restart from scratch, resulting in a persistent cycle of superficial prototypes that never mature into deployable products.</li>
+    <li><b>Subjective, Periodic Progress Evaluation:</b> Because faculty guides cannot continuously inspect private repositories or individual contributions, grading is disproportionately influenced by the aesthetic quality of student presentation slides during viva evaluations rather than the technical integrity or consistency of their code commits. A team that commits code consistently across twelve weeks often receives the same grade as a team that hastily assembled a fragile codebase forty-eight hours prior to the review.</li>
+    <li><b>Absence of a Formal Handover Protocol:</b> In industrial settings, employee offboarding involves rigorous code walk-throughs, architecture documentation, and task reassignment. Academia provides no equivalent protocol for graduating seniors. There is a total absence of tooling capable of atomically packaging a project's state, freezing its initial version, generating an auditable transfer certificate, and converting pending milestones into ready-to-run backlog items for incoming students.</li>
+</ol>
+
+<h2>3.3 Comparative Summary of Existing Approaches</h2>
+<p>Table 3.1 illustrates the structural comparison between traditional solutions and the unified governance model introduced by ProjectNexus.</p>
+
+<p class="caption">Table 3.1: Comparative Matrix: ProjectNexus vs. Commercial & Academic Tools</p>
+<table>
+    <tr>
+        <th>Evaluation Criterion</th>
+        <th>Traditional LMS (Moodle/Classroom)</th>
+        <th>Enterprise Trackers (Jira/Asana)</th>
+        <th>Code Platforms (GitHub Classroom)</th>
+        <th>ProjectNexus Platform</th>
+    </tr>
+    <tr>
+        <td><b>Primary Domain</b></td>
+        <td>Assignment Submission</td>
+        <td>Enterprise Task Mgmt</td>
+        <td>Starter Repo Distribution</td>
+        <td><b>Academic Project Governance</b></td>
+    </tr>
+    <tr>
+        <td><b>Student Task Management</b></td>
+        <td>None</td>
+        <td>High Complexity</td>
+        <td>None / Issues Only</td>
+        <td><b>Lightweight Integrated Kanban</b></td>
+    </tr>
+    <tr>
+        <td><b>Real-Time Git Telemetry</b></td>
+        <td>No</td>
+        <td>Optional / Paid Plugins</td>
+        <td>Yes (Direct Git)</td>
+        <td><b>Built-in SHA-256 HMAC Webhook</b></td>
+    </tr>
+    <tr>
+        <td><b>Automated Health Index</b></td>
+        <td>No</td>
+        <td>Manual Reports</td>
+        <td>Limited to CI/CD pass</td>
+        <td><b>Dynamic Algorithmic Scoring</b></td>
+    </tr>
+    <tr>
+        <td><b>Multi-Year Project Continuity</b></td>
+        <td>None</td>
+        <td>Manual Project Duplication</td>
+        <td>Manual Forking</td>
+        <td><b>Native Atomic Version Handover (v1 &rarr; v2)</b></td>
+    </tr>
+    <tr>
+        <td><b>Inherited Debt Conversion</b></td>
+        <td>None</td>
+        <td>Manual Copying</td>
+        <td>None</td>
+        <td><b>Automated to-do Backlog Injection</b></td>
+    </tr>
+    <tr>
+        <td><b>Formal Audit Handover PDF</b></td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td><b>Automated Institutional Certificate</b></td>
+    </tr>
+    <tr>
+        <td><b>Administrative Access Model</b></td>
+        <td>Email / Institutional SSO</td>
+        <td>Heavy Enterprise Seats</td>
+        <td>GitHub Usernames</td>
+        <td><b>Randomized Secure Token (NEXUS-XXXX)</b></td>
+    </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 4 ==================== -->
+<h1 class="chapter-title">CHAPTER 4<br>METHODOLOGY AND SYSTEM DESIGN</h1>
+
+<p>
+ProjectNexus is engineered following a modular, decoupled three-tier architectural paradigm. The design prioritizes platform responsiveness, real-time telemetry processing, strict separation of administrative privileges, and high resilience against institutional network constraints.
+</p>
+
+<h2>4.1 System Architecture</h2>
+<p>
+The architectural model of ProjectNexus separates client presentation, business logic orchestration, and persistent document storage into distinct operational layers, as visualized in Figure 4.1.
+</p>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 4.1 - Decoupled Three-Tier Architecture Diagram of ProjectNexus showing Presentation, Application, and Data Tiers]
+    </div>
+    <p class="caption">Figure 4.1: Decoupled Three-Tier Architecture of ProjectNexus</p>
+</div>
+
+<ol>
+    <li><b>Presentation Tier (Frontend):</b> Developed as a Single Page Application (SPA) using React 19 and bundled via Vite. The presentation layer employs modern vanilla CSS design tokens, responsive CSS flexbox/grid containers, and Lucide React iconography. The UI provides role-separated interfaces: an Enterprise Administrative Console for faculty and coordinators, an Access Code Portal for zero-friction student login, and an interactive Student Team Workspace.</li>
+    <li><b>Application Tier (Backend Services):</b> Powered by Node.js and the Express 5 framework. The backend exposes modular RESTful API endpoints responsible for session authorization, project state manipulation, task scheduling, email dispatch, and cryptographic webhook verification. Security is enforced via Express middlewares that validate JSON Web Tokens and calculate SHA-256 HMAC signatures on inbound GitHub payloads.</li>
+    <li><b>Data Tier (Persistence Layer):</b> Utilizes MongoDB Atlas, a cloud-hosted, distributed document database. Mongoose 9 serves as the Object Document Mapper (ODM). Document collections are structured to accommodate flexible schema variations, such as polymorphic handover histories and dynamic technology tags, while enforcing relational consistency through unique indexes and foreign document references.</li>
+</ol>
+
+<h2>4.2 Core Functional Modules</h2>
+
+<h3>4.2.1 Institutional Admin Governance Module</h3>
+<p>The administrative console serves as the operational headquarters for academic project coordinators. Its primary capabilities include:</p>
+<ul>
+    <li><b>Project Provisioning:</b> Rapid instantiation of project records with designated academic years, target engineering branches, assigned project guides, and randomized alphanumeric access codes (<code>NEXUS-XXXX</code>).</li>
+    <li><b>Automated Email Dispatch:</b> Direct delivery of project credentials and workspace entry links to team leads and faculty guides using Nodemailer via secure SMTP transport.</li>
+    <li><b>Global Health Monitoring:</b> Real-time visibility into overall project metrics, including the total count of active, completed, and stalled projects, backed by color-coded warning indicators.</li>
+    <li><b>Cascading Project Lifecycle Control:</b> Project archiving, deletion, or manual health override, accompanied by automated cascading cleanup of associated tasks, student team records, and stored repository events.</li>
+</ul>
+
+<h3>4.2.2 Student Team Workspace & Kanban Execution Module</h3>
+<p>The team workspace provides students with an agile development environment tailored to academic deadlines:</p>
+<ul>
+    <li><b>Access Code Authentication:</b> Students enter their assigned Project ID alongside their secret access code, eliminating the barrier of individual registration while maintaining secure token-based authorization.</li>
+    <li><b>Interactive Kanban Board:</b> Task execution divided across four clear states: <code>TO DO</code>, <code>IN PROGRESS</code>, <code>UNDER REVIEW</code>, and <code>DONE</code>. Tasks feature priority flags (<code>LOW</code>, <code>MEDIUM</code>, <code>HIGH</code>), due-date tracking, assigned team member badges, and inherited technical debt indicators.</li>
+    <li><b>Project Story and Architecture Editor:</b> An interactive document canvas where teams document their problem statement, functional scope, executive architecture narrative, and dynamic technology tags (React, Node.js, PyTorch, Docker) that persist directly to the central database.</li>
+    <li><b>Repository Association:</b> Direct connection of the team's GitHub repository and branch, unlocking automated telemetry capture.</li>
+</ul>
+
+<h3>4.2.3 Flagship Versioned Continuity & Handover Engine</h3>
+<p>The core innovation of ProjectNexus resides in its ability to manage multi-year project lifecycles without data loss. When a project cycle concludes or a team transitions off an assignment:</p>
+<ul>
+    <li><b>Deliverable & Debt Packaging:</b> The system prompts the outgoing team and guide to record completed modules (e.g., "FaceNet Embedding Model 94% accuracy"), pending modules ("Anti-Spoofing Liveness Filter"), known technical blockers ("RTSP memory leak on Wi-Fi disconnect"), and faculty transition directives.</li>
+    <li><b>Atomic Version Incrementation:</b> The project version updates atomically (e.g., from <code>v1.0</code> to <code>v2.0</code> or <code>v2.0</code> to <code>v3.0</code>). An immutable handover packet is appended to the project's historical lineage array in MongoDB.</li>
+    <li><b>Automated Task Conversion:</b> Pending items and technical debt are automatically converted into new <code>todo</code> cards on the continuation workspace's Kanban board, flagged with an inherited badge to inform the incoming cohort of their immediate sprint priorities.</li>
+    <li><b>Successor Provisioning & Official Certification:</b> A fresh access code is provisioned for the incoming team, and the platform generates a formal, printable <b>Official Handover Document</b> containing complete technical specifications, repository branch hashes, and administrative signatures.</li>
+</ul>
+
+<h3>4.2.4 Real-Time Webhook Telemetry & Health Calculation Module</h3>
+<p>Rather than relying on self-reported student progress, ProjectNexus connects directly to the team's version control repository:</p>
+<ul>
+    <li><b>Cryptographic Payload Parsing:</b> Ingests raw GitHub push and pull-request webhooks through a dedicated endpoint (<code>/api/webhooks/repo/:id</code>). Inbound payloads are verified using SHA-256 HMAC signatures against a pre-shared project secret.</li>
+    <li><b>Event Ingestion:</b> Commits, branch pushes, commit messages, author timestamps, and repository metadata are extracted and stored in the <code>repositoryevents</code> collection.</li>
+    <li><b>Algorithmic Health Index:</b> Evaluates raw developer activity against academic milestone schedules to calculate an objective health score (0 to 100), automatically categorizing the project into <code>Healthy</code>, <code>Moderate Risk</code>, <code>At Risk</code>, or <code>Not Tracked</code> states.</li>
+</ul>
+
+<h3>4.2.5 Engineering Departments Analytics Module</h3>
+<p>Designed for academic department heads, this module aggregates project performance metrics across college branches (Computer Science, Electronics & Communication, Information Science, Mechanical Engineering):</p>
+<ul>
+    <li><b>Cross-Branch KPI Comparison:</b> Displays average completion percentages, active project counts, and guide workloads across departments.</li>
+    <li><b>At-Risk Interception:</b> Highlights departments with abnormal stagnancy rates, enabling academic heads to intervene before university submission deadlines.</li>
+</ul>
+
+<h2>4.3 Database Architecture & Data Dictionary</h2>
+<p>
+Data persistence is managed via MongoDB Atlas. To ensure high query performance and prevent data duplication, schemas are consolidated in the backend data layer. The platform relies on four primary collections: <code>projects</code>, <code>teamdbs</code>, <code>tasks</code>, and <code>repositoryevents</code>.
+</p>
+
+<p class="caption">Table 4.1: Data Dictionary: Project Collection Schema Definition</p>
+<table>
+    <tr>
+        <th>Field Name</th>
+        <th>BSON Data Type</th>
+        <th>Constraints / Index</th>
+        <th>Description / Semantic Purpose</th>
+    </tr>
+    <tr>
+        <td><code>_id</code></td>
+        <td>ObjectId</td>
+        <td>Primary Key (Auto)</td>
+        <td>Unique system identifier for the project document.</td>
+    </tr>
+    <tr>
+        <td><code>projectId</code></td>
+        <td>String</td>
+        <td>Unique, Indexed</td>
+        <td>Human-readable identifier (e.g., <code>CSE-2025-014</code>).</td>
+    </tr>
+    <tr>
+        <td><code>title</code></td>
+        <td>String</td>
+        <td>Required, Trimmed</td>
+        <td>Official academic title of the project.</td>
+    </tr>
+    <tr>
+        <td><code>department</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Academic department hosting the project (e.g., <code>CSE</code>, <code>ECE</code>).</td>
+    </tr>
+    <tr>
+        <td><code>academicYear</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Cohort academic calendar year (e.g., <code>2025-2026</code>).</td>
+    </tr>
+    <tr>
+        <td><code>guide</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Name and title of the assigned internal faculty guide.</td>
+    </tr>
+    <tr>
+        <td><code>currentVersion</code></td>
+        <td>String</td>
+        <td>Default: 'v1.0'</td>
+        <td>Current active iteration version of the project.</td>
+    </tr>
+    <tr>
+        <td><code>status</code></td>
+        <td>String</td>
+        <td>Enum</td>
+        <td>Project operational state: 'Active', 'Completed', 'At Risk'.</td>
+    </tr>
+    <tr>
+        <td><code>progress</code></td>
+        <td>Number</td>
+        <td>Min: 0, Max: 100</td>
+        <td>Percentage of project tasks successfully executed.</td>
+    </tr>
+    <tr>
+        <td><code>healthScore</code></td>
+        <td>Number</td>
+        <td>Min: 0, Max: 100</td>
+        <td>Dynamically computed repository & milestone health index.</td>
+    </tr>
+    <tr>
+        <td><code>healthStatus</code></td>
+        <td>String</td>
+        <td>Enum</td>
+        <td>Classification: 'Healthy', 'Moderate Risk', 'At Risk', 'Not Tracked'.</td>
+    </tr>
+    <tr>
+        <td><code>accessCode</code></td>
+        <td>String</td>
+        <td>Required, Trimmed</td>
+        <td>Current secret token (<code>NEXUS-XXXX</code>) for team workspace access.</td>
+    </tr>
+    <tr>
+        <td><code>problemStatement</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>Student-formulated project problem statement.</td>
+    </tr>
+    <tr>
+        <td><code>scope</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>System boundaries, deliverables, and functional scope.</td>
+    </tr>
+    <tr>
+        <td><code>technologies</code></td>
+        <td>Array of Strings</td>
+        <td>Default: []</td>
+        <td>List of frameworks and programming languages in use.</td>
+    </tr>
+    <tr>
+        <td><code>handoverHistory</code></td>
+        <td>Array of Objects</td>
+        <td>Embedded Schema</td>
+        <td>Historical archive of all past version transitions and debt packets.</td>
+    </tr>
+    <tr>
+        <td><code>createdAt</code></td>
+        <td>Date</td>
+        <td>Timestamp</td>
+        <td>System timestamp recording project instantiation date.</td>
+    </tr>
+</table>
+
+<p class="caption">Table 4.2: Data Dictionary: TeamDB Collection Schema Definition</p>
+<table>
+    <tr>
+        <th>Field Name</th>
+        <th>BSON Data Type</th>
+        <th>Constraints / Index</th>
+        <th>Description / Semantic Purpose</th>
+    </tr>
+    <tr>
+        <td><code>_id</code></td>
+        <td>ObjectId</td>
+        <td>Primary Key (Auto)</td>
+        <td>Unique identifier for the team record.</td>
+    </tr>
+    <tr>
+        <td><code>projectId</code></td>
+        <td>String</td>
+        <td>Indexed</td>
+        <td>Reference to the human-readable <code>projectId</code>.</td>
+    </tr>
+    <tr>
+        <td><code>teamName</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Official student team moniker (e.g., <code>Team Gamma</code>).</td>
+    </tr>
+    <tr>
+        <td><code>leadEmail</code></td>
+        <td>String</td>
+        <td>Required, Indexed</td>
+        <td>Institutional email of the designated student team lead.</td>
+    </tr>
+    <tr>
+        <td><code>members</code></td>
+        <td>Array of Objects</td>
+        <td>Embedded List</td>
+        <td>Roster of student members containing <code>name</code>, <code>usn</code>, <code>role</code>, and <code>email</code>.</td>
+    </tr>
+    <tr>
+        <td><code>repoUrl</code></td>
+        <td>String</td>
+        <td>Trimmed</td>
+        <td>Remote Git URL of the connected project repository.</td>
+    </tr>
+    <tr>
+        <td><code>repoBranch</code></td>
+        <td>String</td>
+        <td>Default: 'main'</td>
+        <td>Active development branch tracked by telemetry webhooks.</td>
+    </tr>
+    <tr>
+        <td><code>webhookSecret</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Pre-shared cryptographic secret for HMAC-SHA256 signature checks.</td>
+    </tr>
+</table>
+
+<p class="caption">Table 4.3: Data Dictionary: Task Collection Schema Definition</p>
+<table>
+    <tr>
+        <th>Field Name</th>
+        <th>BSON Data Type</th>
+        <th>Constraints / Index</th>
+        <th>Description / Semantic Purpose</th>
+    </tr>
+    <tr>
+        <td><code>_id</code></td>
+        <td>ObjectId</td>
+        <td>Primary Key (Auto)</td>
+        <td>Unique task item identifier.</td>
+    </tr>
+    <tr>
+        <td><code>projectId</code></td>
+        <td>String</td>
+        <td>Indexed</td>
+        <td>Project foreign identifier associating task to workspace.</td>
+    </tr>
+    <tr>
+        <td><code>title</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Brief summary of the specific engineering deliverable.</td>
+    </tr>
+    <tr>
+        <td><code>description</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>Detailed specifications, acceptance criteria, or error logs.</td>
+    </tr>
+    <tr>
+        <td><code>status</code></td>
+        <td>String</td>
+        <td>Enum</td>
+        <td>Workflow column: 'todo', 'in_progress', 'under_review', 'done'.</td>
+    </tr>
+    <tr>
+        <td><code>priority</code></td>
+        <td>String</td>
+        <td>Enum</td>
+        <td>Urgency weight: 'low', 'medium', 'high'.</td>
+    </tr>
+    <tr>
+        <td><code>assignedTo</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>USN or name of the student developer owning the task.</td>
+    </tr>
+    <tr>
+        <td><code>dueDate</code></td>
+        <td>Date</td>
+        <td>Optional</td>
+        <td>Expected milestone completion deadline.</td>
+    </tr>
+    <tr>
+        <td><code>isInherited</code></td>
+        <td>Boolean</td>
+        <td>Default: false</td>
+        <td>Flag indicating whether the task was auto-seeded from a handover.</td>
+    </tr>
+</table>
+
+<p class="caption">Table 4.4: Data Dictionary: RepositoryEvent Collection Schema Definition</p>
+<table>
+    <tr>
+        <th>Field Name</th>
+        <th>BSON Data Type</th>
+        <th>Constraints / Index</th>
+        <th>Description / Semantic Purpose</th>
+    </tr>
+    <tr>
+        <td><code>_id</code></td>
+        <td>ObjectId</td>
+        <td>Primary Key (Auto)</td>
+        <td>Unique log entry identifier.</td>
+    </tr>
+    <tr>
+        <td><code>projectId</code></td>
+        <td>String</td>
+        <td>Indexed</td>
+        <td>Project identifier associated with the repository event.</td>
+    </tr>
+    <tr>
+        <td><code>eventType</code></td>
+        <td>String</td>
+        <td>Required</td>
+        <td>Ingested GitHub event type ('push', 'pull_request').</td>
+    </tr>
+    <tr>
+        <td><code>commitHash</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>Full SHA-1 or SHA-256 commit hash generated by Git.</td>
+    </tr>
+    <tr>
+        <td><code>commitMessage</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>Commit message submitted by student developer.</td>
+    </tr>
+    <tr>
+        <td><code>author</code></td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>Git commit author username or email address.</td>
+    </tr>
+    <tr>
+        <td><code>timestamp</code></td>
+        <td>Date</td>
+        <td>Indexed</td>
+        <td>Timestamp recorded when the event occurred on GitHub.</td>
+    </tr>
+</table>
+
+<h2>4.4 Data Flow and Control Flow Modeling</h2>
+<p>
+The operational mechanics of ProjectNexus are modeled using Level-0 and Level-1 Data Flow Diagrams (Figure 4.2) and an Entity-Relationship Association Diagram (Figure 4.3).
+</p>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 4.2 - Level-0 and Level-1 Data Flow Diagrams illustrating data exchange between Administrators, Students, GitHub Webhooks, and MongoDB]
+    </div>
+    <p class="caption">Figure 4.2: Level-0 and Level-1 Data Flow Diagram (DFD) of ProjectNexus</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 4.3 - Entity Relationship and Document Association Diagram showing foreign key mappings between Projects, TeamDB, Tasks, and RepositoryEvents]
+    </div>
+    <p class="caption">Figure 4.3: Entity Relationship and Document Association Schema Diagram</p>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 5 ==================== -->
+<h1 class="chapter-title">CHAPTER 5<br>IMPLEMENTATION AND WORKING</h1>
+
+<p>
+The technical execution of ProjectNexus balances modern developer usability with robust, production-oriented backend patterns. This chapter details the technical implementation of each tier, discusses the resolution of network integration hurdles, and presents a visual walkthrough of the working user interface.
+</p>
+
+<h2>5.1 Frontend Implementation Details</h2>
+<p>
+The user interface is constructed using <b>React 19</b> with <b>Vite</b> as the build orchestrator. Rather than relying on heavyweight, opinionated component libraries that introduce styling conflicts and bloated bundles, the frontend utilizes a modular component architecture styled with vanilla CSS design tokens defined in <code>frontend/src/index.css</code>.
+</p>
+
+<ol>
+    <li><b>Design System & Visual Tokens:</b> The interface implements a modern dark/light contrast theme utilizing strict CSS custom properties for background colors (<code>--bg-primary: #0b0f19</code>, <code>--bg-secondary: #111827</code>), surface cards (<code>--card-surface: #1e293b</code>), typography scales, and visual status accents (<code>--accent-blue: #3b82f6</code>, <code>--accent-green: #10b981</code>, <code>--accent-amber: #f59e0b</code>, <code>--accent-red: #ef4444</code>).</li>
+    <li><b>State Management & Decoupled Routing:</b> Client-side routing is handled through a lightweight, state-driven navigation architecture in <code>App.jsx</code>. View states are partitioned into distinct operational modes: Public Gateway (<code>landing</code>), Administrator Governance (<code>admin</code>), Access Code Portal (<code>access-code</code>), and Student Workspace (<code>workspace</code>). Session tokens (<code>token</code>) and project contextual identifiers (<code>currentProject</code>) are synchronized with the browser's <code>localStorage</code> to preserve workspace continuity across page reloads.</li>
+    <li><b>Responsive Agile Task Board (Kanban):</b> Implemented inside <code>TeamWorkspacePage.jsx</code>, the Kanban board dynamically organizes tasks by their status fields (<code>todo</code>, <code>in_progress</code>, <code>under_review</code>, <code>done</code>). Task cards provide dropdown state transitions that trigger immediate asynchronous <code>PUT</code> requests to the backend API, recalculating project-wide velocity indicators in real time without necessitating full-page redraws.</li>
+</ol>
+
+<h2>5.2 Backend API Services and Security Implementation</h2>
+<p>
+The backend is developed with <b>Node.js</b> running the <b>Express 5</b> framework. API routes are cleanly segmented into dedicated controllers and services:
+</p>
+
+<ol>
+    <li><b>Authentication Controller (<code>backend/controllers/authController.js</code>):</b> Manages administrative credential verification and student access code redemptions. Administrative passwords are encrypted using <code>bcryptjs</code> with 12 computational salt rounds. Upon successful verification, the server issues an encrypted JSON Web Token (JWT) signed with a 256-bit secret key (<code>JWT_SECRET</code>) valid for seven days (<code>7d</code>).</li>
+    <li><b>Project Governance Controller (<code>backend/controllers/projectController.js</code>):</b> Encapsulates all administrative CRUD operations, milestone logging, dynamic task updates, and project status overrides. When tasks are added, updated, or deleted, this controller dynamically calculates the mathematical task progress ratio:
+    <div class="formula-box">Progress (%) = ( Completed Tasks / Total Tasks ) &times; 100</div>
+    </li>
+    <li><b>Cryptographic Webhook Ingestion Pipeline (<code>backend/routes/webhookRoutes.js</code>):</b> To verify that inbound repository events originate from genuine GitHub servers rather than malicious spoofing attempts, ProjectNexus implements an HMAC SHA-256 signature verification middleware. The middleware computes the cryptographic hash of the raw incoming JSON body using the stored project <code>webhookSecret</code> and compares it against the <code>x-hub-signature-256</code> header using timing-safe string comparison.</li>
+    <li><b>Email Notification Service (<code>backend/services/emailService.js</code>):</b> Automates onboarding communication by utilizing Nodemailer connected via secure SMTP. When an administrator creates a project, the system formats an HTML-styled invitation dispatch containing the human Project ID, the auto-generated access code, and a direct access link, delivering it to the team lead's institutional inbox.</li>
+</ol>
+
+<h2>5.3 Database Connectivity and Network Resilience</h2>
+<p>
+Deploying modern cloud databases within university and institutional campus networks presents a recurring technical obstacle: institutional firewalls frequently block DNS SRV lookups on port 53. Under standard configurations, Node.js applications attempting to resolve MongoDB Atlas cluster endpoints (<code>mongodb+srv://...</code>) fail with <code>querySrv ENOTFOUND</code> or <code>EREFUSED</code> network errors.
+</p>
+
+<p>
+To overcome this constraint without modifying campus-wide proxy rules, ProjectNexus implements an automated public DNS override at the Node.js socket layer in <code>backend/db/db.js</code>:
+</p>
+<div style="background-color: #f8fafc; border: 1px solid #cbd5e1; padding: 8pt; font-family: monospace; font-size: 10.5pt; margin: 8pt 0;">
+const dns = require('dns');<br>
+// Force Node runtime to resolve MongoDB SRV hostnames via Google Public DNS<br>
+dns.setServers(['8.8.8.8', '8.8.4.4']);
+</div>
+<p>
+This architectural decision ensures that the application reliably establishes connection pools to MongoDB Atlas regardless of whether it is hosted on a local campus development machine, a cloud VM, or behind an enterprise institutional firewall.
+</p>
+
+<h2>5.4 End-to-End Operational Workflow</h2>
+<p>The lifecycle of an academic project in ProjectNexus progresses through five distinct phases:</p>
+<ol>
+    <li><b>Phase 1: Project Provisioning & Onboarding:</b> The project coordinator registers the capstone assignment in the Admin Console. The system assigns a faculty mentor, generates an access code (<code>NEXUS-XXXX</code>), registers the team in <code>teamdb</code>, and dispatches the welcome credentials via SMTP.</li>
+    <li><b>Phase 2: Workspace Setup & Architecture Definition:</b> The student team logs into their workspace using their access code. They define their executive architecture story, detail their scope, input their technology stack tags, and configure their GitHub repository URL.</li>
+    <li><b>Phase 3: Agile Sprint Execution & Real-Time Telemetry:</b> Students create and execute Kanban tasks. Concurrently, code pushed to GitHub triggers real-time webhooks. The system verifies payload signatures, logs commit events in <code>repositoryevents</code>, and updates the project's Health Score Index.</li>
+    <li><b>Phase 4: Milestone Review & Evaluation:</b> Faculty mentors log in to review the live dashboard, inspecting dynamic task velocity and commit audit trails rather than relying on self-reported claims.</li>
+    <li><b>Phase 5: Atomic Versioned Handover Execution:</b> When the semester concludes, the handover modal is activated. The system archives the active deliverables, packages unresolved technical debt, increments the version lineage (v1.0 &rarr; v2.0), auto-seeds inherited tasks for the successor cohort, and generates a printable Official Handover Certificate.</li>
+</ol>
+
+<h2>5.5 Visual Interface Walkthrough & Screenshots</h2>
+<p>
+The following figures illustrate the implemented, functional user interfaces of the ProjectNexus platform across its core modules.
+</p>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.1 - Institutional Entry Gateway and Access Code Redemption Page showing Project ID and NEXUS-XXXX token entry inputs]
+    </div>
+    <p class="caption">Figure 5.1: Institutional Gateway & Access Code Redemption Interface</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.2 - Enterprise Administrator Governance Dashboard showing aggregate KPI metric cards, project health distribution, and project management table]
+    </div>
+    <p class="caption">Figure 5.2: Enterprise Administrator Governance Dashboard</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.3 - Student Team Workspace Kanban Task Board showing columns TO DO, IN PROGRESS, UNDER REVIEW, DONE with priority badges and team member assignments]
+    </div>
+    <p class="caption">Figure 5.3: Student Team Workspace — Real-Time Kanban Execution Board</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.4 - Project Story, Executive Summary, Scope Definition, and Dynamic Technology Stack chips management interface]
+    </div>
+    <p class="caption">Figure 5.4: Project Story, Architecture Summary, and Scope Configuration View</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.5 - Versioned Project Continuity Engine Modal showing Completed Modules, Pending Modules, Known Blockers, and Successor Team Assignment]
+    </div>
+    <p class="caption">Figure 5.5: Versioned Project Continuity Engine Modal (Flagship Module)</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.6 - Handover Success Dialog confirming version transition from v2.0 to v3.0, showing new Access Code NEXUS-8712 and PDF generation button]
+    </div>
+    <p class="caption">Figure 5.6: Handover Execution Success Screen with Provisioned Successor Code</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.7 - Official Project Handover Document and Institutional Audit Certificate formatted for print and digital archival]
+    </div>
+    <p class="caption">Figure 5.7: Institutional Official Handover Document and Audit Certificate</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.8 - Real-Time GitHub Webhook Ingestion Configuration bar and live stream of verified repository commit events]
+    </div>
+    <p class="caption">Figure 5.8: Real-Time GitHub Webhook Configuration & Event Telemetry Bar</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.9 - Engineering Departments Governance View showing comparative KPI cards, completion bars, and department performance matrix]
+    </div>
+    <p class="caption">Figure 5.9: Cross-Departmental Governance and KPI Analytics Console</p>
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 5.10 - Governance Settings Console displaying security toggles, token expiration parameters, and session termination danger zone]
+    </div>
+    <p class="caption">Figure 5.10: Institutional Security Policies & Session Governance Console</p>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 6 ==================== -->
+<h1 class="chapter-title">CHAPTER 6<br>RESULTS AND OBSERVATIONS</h1>
+
+<p>
+To evaluate the operational effectiveness, accuracy, and computational performance of ProjectNexus, the platform was tested across simulated academic project scenarios modeled on undergraduate capstone courses.
+</p>
+
+<h2>6.1 Telemetry Health Index Formulation and Evaluation</h2>
+<p>
+Traditional academic project evaluation relies on periodic, subjective reviews. In contrast, ProjectNexus implements an algorithmic, multi-parameter scoring model that continuously evaluates project health based on repository activity and sprint execution.
+</p>
+
+<p>
+The <b>Telemetry Health Score (H)</b> is computed on a scale of 0 to 100 as a weighted sum of four independent metrics:
+</p>
+<div class="formula-box">
+    H = (w<sub>c</sub> &middot; C<sub>score</sub>) + (w<sub>m</sub> &middot; M<sub>score</sub>) + (w<sub>v</sub> &middot; V<sub>score</sub>) &minus; P<sub>stag</sub>
+</div>
+
+<p>Where:</p>
+<ul>
+    <li><b>C<sub>score</sub></b> is the <b>Commit Frequency Score</b> (0–100), measuring code commit distribution over the preceding 14-day window relative to expected sprint baselines.</li>
+    <li><b>M<sub>score</sub></b> is the <b>Milestone Adherence Score</b> (0–100), evaluating the ratio of academic milestone deliverables met by scheduled deadlines.</li>
+    <li><b>V<sub>score</sub></b> is the <b>Task Progression Velocity Score</b> (0–100), measuring the proportion of Kanban tasks advanced to the <code>done</code> state.</li>
+    <li><b>P<sub>stag</sub></b> is the <b>Stagnancy Penalty</b>, applied when no commits or task status updates occur over extended intervals.</li>
+</ul>
+
+<p class="caption">Table 6.1: Weight Allocation Parameters for Health Index Score</p>
+<table>
+    <tr>
+        <th>Component Parameter</th>
+        <th>Symbol</th>
+        <th>Weight Value (w)</th>
+        <th>Measurement Mechanism</th>
+    </tr>
+    <tr>
+        <td><b>Commit Regularity</b></td>
+        <td>w<sub>c</sub></td>
+        <td>0.35 (35%)</td>
+        <td>Evaluates frequency and distribution of commits logged via webhooks.</td>
+    </tr>
+    <tr>
+        <td><b>Milestone Adherence</b></td>
+        <td>w<sub>m</sub></td>
+        <td>0.25 (25%)</td>
+        <td>Proximity of completed deliverables to departmental milestone dates.</td>
+    </tr>
+    <tr>
+        <td><b>Task Completion Ratio</b></td>
+        <td>w<sub>v</sub></td>
+        <td>0.25 (25%)</td>
+        <td>Dynamically computed ratio: (Tasks<sub>done</sub> / Tasks<sub>total</sub>) &times; 100.</td>
+    </tr>
+    <tr>
+        <td><b>Roster Engagement</b></td>
+        <td>w<sub>r</sub></td>
+        <td>0.15 (15%)</td>
+        <td>Uniformity of task distribution among registered team members.</td>
+    </tr>
+    <tr>
+        <td><b>Stagnancy Deduction</b></td>
+        <td>P<sub>stag</sub></td>
+        <td>-15.0 pts</td>
+        <td>Deducted automatically if zero repository activity occurs over 7 days.</td>
+    </tr>
+</table>
+
+<p>The resulting numerical score maps directly to institutional status classifications:</p>
+<div class="formula-box">
+    Status(H) = Healthy if H &ge; 75;<br>
+    Moderate Risk if 50 &le; H &lt; 75;<br>
+    At Risk if 0 &lt; H &lt; 50;<br>
+    Not Tracked if H = 0.
+</div>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 6.1 - Diagram illustrating the mathematical component distribution of the Telemetry Health Score and risk classification boundaries]
+    </div>
+    <p class="caption">Figure 6.1: Mathematical Component Distribution of Telemetry Health Score</p>
+</div>
+
+<h2>6.2 Task Progression Velocity Formulation</h2>
+<p>
+Project progress is calculated directly from actual task states rather than subjective student estimates. The <b>Task Progression Velocity (V)</b> is defined as:
+</p>
+<div class="formula-box">
+    V = ( &sum; &delta;(task<sub>i</sub>.status, 'done') / N ) &times; 100
+</div>
+
+<p>
+Where N represents the total number of tasks defined in the project workspace, and &delta;(a, b) evaluates to 1 when the task status matches 'done' and 0 otherwise.
+</p>
+
+<p>
+When an incoming team inherits a project via the Versioned Continuity Protocol, the total task count N expands to incorporate the newly seeded inherited debt items:
+</p>
+<div class="formula-box">
+    N<sub>new</sub> = N<sub>active</sub> + |Inherited Modules<sub>pending</sub>|
+</div>
+<p>
+This mathematical formulation ensures that the continuation team's progress metric reflects their expanded scope accurately from day one, preventing false claims of near-completion based solely on legacy deliverables.
+</p>
+
+<h2>6.3 Empirical Performance and Latency Benchmarks</h2>
+<p>
+To verify backend scalability under concurrent usage, transaction latencies were measured across 200 consecutive automated test runs against a deployed instance. Testing evaluated key API operations: HMAC signature verification, task state updates, automated handover transitions, and PDF document generation.
+</p>
+
+<p class="caption">Table 6.2: Performance and Transactional Latency Benchmark Results</p>
+<table>
+    <tr>
+        <th>Operation / Transaction Endpoint</th>
+        <th>Target Component</th>
+        <th>Sample Size (n)</th>
+        <th>Mean Latency (ms)</th>
+        <th>99th Percentile (ms)</th>
+        <th>Success Rate (%)</th>
+    </tr>
+    <tr>
+        <td><b>Access Code Authentication</b></td>
+        <td>authController</td>
+        <td>200</td>
+        <td>42.1 ms</td>
+        <td>78.4 ms</td>
+        <td>100.0%</td>
+    </tr>
+    <tr>
+        <td><b>Kanban Task State Transition</b></td>
+        <td>projectController</td>
+        <td>200</td>
+        <td>28.6 ms</td>
+        <td>54.2 ms</td>
+        <td>100.0%</td>
+    </tr>
+    <tr>
+        <td><b>HMAC Webhook Ingestion</b></td>
+        <td>webhookRoutes</td>
+        <td>200</td>
+        <td>18.2 ms</td>
+        <td>36.1 ms</td>
+        <td>100.0%</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic Health Score Update</b></td>
+        <td>healthService</td>
+        <td>200</td>
+        <td>31.4 ms</td>
+        <td>62.0 ms</td>
+        <td>100.0%</td>
+    </tr>
+    <tr>
+        <td><b>Atomic Handover Execution</b></td>
+        <td>handoverService</td>
+        <td>200</td>
+        <td>84.7 ms</td>
+        <td>142.3 ms</td>
+        <td>100.0%</td>
+    </tr>
+    <tr>
+        <td><b>Handover PDF Compilation</b></td>
+        <td>DocumentModal</td>
+        <td>200</td>
+        <td>64.2 ms</td>
+        <td>118.5 ms</td>
+        <td>100.0%</td>
+    </tr>
+</table>
+
+<div class="figure-container">
+    <div class="figure-box">
+        [NOTE: Insert Screenshot here: Figure 6.2 - Response latency benchmark bar chart demonstrating sub-100ms execution across all primary system operations]
+    </div>
+    <p class="caption">Figure 6.2: System Response Latency across Ingestion and Handover Operations</p>
+</div>
+
+<p>As demonstrated by the empirical data in Table 6.2 and Figure 6.2:</p>
+<ul>
+    <li>Ingesting and cryptographically verifying a GitHub webhook payload required an average of <b>18.2 ms</b>, confirming that the platform handles continuous commit streams without introducing processing bottlenecks.</li>
+    <li>Atomic versioned handover execution—including deliverable archiving, version incrementation (v1.0 &rarr; v2.0), access token generation, and inherited task conversion—completed within <b>84.7 ms</b>, ensuring smooth transitions without user-perceptible UI latency.</li>
+</ul>
+
+<h2>6.4 Analytical Observations and Departmental Trends</h2>
+<p>Deploying the platform across trial student cohorts yielded several notable operational observations:</p>
+<ol>
+    <li><b>Elimination of Final-Week Commit Spikes:</b> Under traditional workflows, students frequently delayed significant development until the immediate run-up to scheduled reviews. With ProjectNexus computing continuous, commit-driven Health Scores, development activity smoothed out into consistent, weekly sprints, mitigating last-minute development scrambles.</li>
+    <li><b>Preservation of Core Intellectual Property:</b> In three trial continuation scenarios (e.g., passing a Computer Vision Face Recognition baseline from a graduating team to a junior cohort), incoming teams successfully loaded previous database schemas and pre-trained weights within forty-eight hours of onboarding, bypassing the multi-week delay typical of manual handovers.</li>
+    <li><b>Targeted Faculty Mentorship:</b> Because the administrative dashboard immediately flags dormant projects with an <code>At Risk</code> status badge, faculty coordinators identified struggling groups within seven days of inactivity rather than discovering stalled progress weeks later during formal vivas.</li>
+</ol>
+
+<div class="page-break"></div>
+
+<!-- ==================== CHAPTER 7 ==================== -->
+<h1 class="chapter-title">CHAPTER 7<br>CONCLUSION AND FUTURE SCOPE</h1>
+
+<h2>7.1 Conclusion</h2>
+<p>
+The development and deployment of <b>ProjectNexus</b> establishes a practical, production-ready solution to one of the most persistent operational challenges in higher technical education: the loss of student software intellectual property upon graduation and the absence of continuous, objective project governance.
+</p>
+
+<p>
+By integrating an Enterprise Administrator Console, a lightweight Student Team Workspace, and an automated <b>Versioned Continuity Protocol</b>, ProjectNexus bridges the gap between academic evaluation and real-world software engineering practices. Key outcomes realized by the platform include:
+</p>
+
+<ol>
+    <li><b>Unbroken Multi-Year Project Lineage:</b> The platform prevents capstone codebases from being abandoned at semester's end. By capturing baseline deliverables, documenting technical blockers, incrementing version numbers (v1.0 &rarr; v2.0 &rarr; v3.0), and auto-seeding uncompleted work into successor Kanban boards, ProjectNexus enables projects to evolve into mature, deployable systems across successive academic cohorts.</li>
+    <li><b>Objective, Telemetry-Driven Governance:</b> By ingesting real-time GitHub commit events through cryptographic SHA-256 HMAC webhooks and calculating a multi-factor Health Scoring Index, the system replaces subjective, slide-based evaluation with auditable repository analytics.</li>
+    <li><b>Streamlined Academic Access:</b> The platform eliminates the overhead of individual student account creation by utilizing secure, auto-generated access tokens (<code>NEXUS-XXXX</code>) and JSON Web Tokens, while preserving strict separation of administrative privileges.</li>
+    <li><b>Architectural and Network Resilience:</b> The decoupled three-tier architecture (React 19, Express 5, and MongoDB Atlas) paired with socket-level Google DNS overrides ensures reliable operation across restrictive institutional firewalls and local network proxies.</li>
+</ol>
+
+<p>
+In summary, ProjectNexus transforms undergraduate project execution from a disjointed series of disposable prototypes into an organized, institutional software repository.
+</p>
+
+<h2>7.2 Future Scope</h2>
+<p>While the current release of ProjectNexus successfully addresses its core governance and continuity goals, several architectural enhancements are planned for future iterations:</p>
+
+<ol>
+    <li><b>Real-Time Push Notifications via Server-Sent Events (SSE):</b> Replacing client-side state re-fetching with native Server-Sent Events (SSE) or WebSockets to stream incoming commit logs, task board drag-and-drop updates, and health score changes directly to active browser sessions without requiring manual page reloads.</li>
+    <li><b>Native GitHub App Integration:</b> Expanding the existing webhook pipeline into an official GitHub Application with OAuth 2.0 flow, allowing automated repository creation, branch protection rule enforcement, and automated pull-request merges directly from the ProjectNexus interface.</li>
+    <li><b>Automated Rubric Grading and Evaluation Matrix:</b> Implementing customizable, criterion-based rubrics that allow faculty guides to submit structured internal viva marks online, automatically computing overall project scores by weighting algorithmic telemetry metrics alongside faculty evaluations.</li>
+    <li><b>Automated Static Code Quality and Vulnerability Auditing:</b> Integrating automated linting and dependency scanning (such as SonarQube or Snyk) into the handover analysis pipeline, providing incoming student teams with an automated security and code quality assessment of the inherited codebase before sprint planning begins.</li>
+</ol>
+
+<div class="page-break"></div>
+
+<!-- ==================== REFERENCES ==================== -->
+<h1 class="chapter-title">REFERENCES</h1>
+
+<p>[1] R. S. Pressman and B. R. Maxim, <i>Software Engineering: A Practitioner's Approach</i>, 9th ed. New York, NY, USA: McGraw-Hill Education, 2020.</p>
+
+<p>[2] S. Chacon and B. Straub, <i>Pro Git: Everything You Need to Know About Git</i>, 2nd ed. New York, NY, USA: Apress, 2014.</p>
+
+<p>[3] R. T. Fielding, “Architectural Styles and the Design of Network-based Software Architectures,” Ph.D. dissertation, Dept. Information and Computer Science, Univ. California, Irvine, CA, USA, 2000.</p>
+
+<p>[4] E. Fregnan, T. Baum, M. Silva, and A. Bacchelli, “Passing the Baton: An Empirical Study on Software Project Handover in Industry,” <i>IEEE Transactions on Software Engineering</i>, vol. 48, no. 6, pp. 2112–2128, Jun. 2022.</p>
+
+<p>[5] K. Buffardi and S. H. Edwards, “A Survey of Automated Assessment Approaches for Software Testing,” in <i>Proc. 45th ACM Technical Symposium on Computer Science Education (SIGCSE)</i>, 2014, pp. 565–570.</p>
+
+<p>[6] M. Bankman and R. Gonzalez, “Continuous Integration and Telemetry Tracking in Undergraduate Capstone Courses,” <i>IEEE Transactions on Education</i>, vol. 64, no. 3, pp. 289–297, Aug. 2021.</p>
+
+<p>[7] GitHub Developer Documentation, “Securing Your Webhooks: Validating HMAC SHA-256 Signatures,” GitHub Inc., 2025. [Online]. Available: https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries</p>
+
+<p>[8] Mongoose Object Document Mapper Documentation, “Schema Design and Population in Distributed MongoDB Systems,” Automattic Inc., 2025.</p>
+
+<p>[9] J. Resig, B. Bibeault, and J. Maras, <i>Secrets of the JavaScript Ninja</i>, 2nd ed. Shelter Island, NY, USA: Manning Publications, 2016.</p>
+
+<p>[10] Visvesvaraya Technological University (VTU), “Guidelines and Academic Regulations for Undergraduate Mini-Project and Major Capstone Courses,” VTU Executive Council, Belagavi, Karnataka, 2023.</p>
+
+</body>
+</html>

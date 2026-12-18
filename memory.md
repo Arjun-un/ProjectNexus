@@ -20,6 +20,7 @@ mini_project/
 ├── CLAUDE.md                   # Standing instructions for agentic coding workflows
 ├── AGENTS.md                   # Canonical instruction rulebook
 ├── memory.md                   # Current architectural memory & project state
+├── ProjectNexus_Project_Report.doc # Institutional academic report (Word format)
 ├── backend/
 │   ├── controllers/            # Request handlers (authController, projectController)
 │   ├── db/                     # Consolidated DB connection & schemas (Project, Task, TeamDB, User, RepositoryEvent, index)
@@ -122,6 +123,8 @@ mini_project/
     * Successor Team Onboarding Terminal Guide featuring copyable `git clone` command, environment setup scripts (`npm install`, `cp .env.example .env`), and immediate sprint priorities.
     * On-demand "⚡ Re-Analyze Repository" button with instant cache (<50ms) and live sync status indicators.
     * Auto-triggered whenever an administrator flags a project "Open to Handover".
+* **Documentation & Academic Project Report**:
+  - Full VTU-compliant academic Mini Project Report compiled and formatted in native Word format (`.doc`) with standard thesis margins (1.25" left binding), formal institutional front matter (Certificate, Declaration, Acknowledgements, Abstract, TOC, List of Figures, List of Tables), full 7 chapters, mathematical formulas, and data dictionaries generated at `ProjectNexus_Project_Report.doc` ready for immediate editing and print.
 
 ### Planned
 * WebSocket / Server-Sent Events (SSE) for live push updates directly into the browser without manual page refresh.
