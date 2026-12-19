@@ -2,6 +2,8 @@ const ngrok = require('@ngrok/ngrok');
 
 let activeListener = null;
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 /**
  * Initializes public ngrok webhook tunnel for development
  * @param {number} port Local server port to expose
@@ -16,24 +18,37 @@ const startTunnel = async (port) => {
   const domain = rawDomain.trim().replace(/^https?:\/\//i, '').replace(/\/+$/, '');
   const authtoken = (process.env.NGROK_AUTHTOKEN || '').trim();
 
-  try {
-    const options = {
-      addr: port,
-      domain: domain
-    };
+  const options = {
+    addr: port,
+    domain: domain
+  };
 
-    if (authtoken) {
-      options.authtoken = authtoken;
-    }
+  if (authtoken) {
+    options.authtoken = authtoken;
+  }
 
-    activeListener = await ngrok.forward(options);
-    console.log(`🌐 [ProjectNexus] Public Webhook Tunnel Active: ${activeListener.url()}`);
-    console.log(`📡 Webhook Tracking Base: ${activeListener.url()}/api/webhooks/repo/<projectId>`);
-  } catch (error) {
-    if (error.message && error.message.includes('ERR_NGROK_334')) {
-      console.log(`🌐 [ProjectNexus] Tunnel is active at https://${domain} (via existing ngrok session)`);
-    } else {
-      console.warn(`⚠️ [ProjectNexus] ngrok tunnel notice: ${error.message}`);
+  const maxAttempts = 6;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      await stopTunnel();
+      activeListener = await ngrok.forward(options);
+      console.log(`🌐 [ProjectNexus] Public Webhook Tunnel Active: ${activeListener.url()}`);
+      console.log(`📡 Webhook Tracking Base: ${activeListener.url()}/api/webhooks/repo/<projectId>`);
+      return;
+    } catch (error) {
+      const msg = error?.message || String(error);
+      if (msg.includes('ERR_NGROK_334') && attempt < maxAttempts) {
+        console.log(`⏳ [ProjectNexus] Waiting for previous ngrok session on ${domain} to release (retry ${attempt}/${maxAttempts - 1})...`);
+        await sleep(2500);
+        continue;
+      }
+
+      if (msg.includes('ERR_NGROK_334')) {
+        console.warn(`⚠️ [ProjectNexus] Domain ${domain} is still held by another ngrok session (ERR_NGROK_334). Close any stray ngrok/node processes if webhooks return 404.`);
+      } else {
+        console.warn(`⚠️ [ProjectNexus] ngrok tunnel notice: ${msg}`);
+      }
+      return;
     }
   }
 };

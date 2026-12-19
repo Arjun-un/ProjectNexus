@@ -59,12 +59,12 @@ const teamDBSchema = new mongoose.Schema({
   leader: {
     name: {
       type: String,
-      required: [true, 'Team leader name is required'],
+      default: '',
       trim: true
     },
     email: {
       type: String,
-      required: [true, 'Team leader email is required'],
+      default: '',
       trim: true,
       lowercase: true
     },
